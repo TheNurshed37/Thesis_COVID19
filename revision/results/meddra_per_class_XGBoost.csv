@@ -1,0 +1,12 @@
+,precision,recall,f1-score,support
+CardioRespiratory_Vascular,0.272,0.315,0.292,200.0
+Gastrointestinal,0.246,0.268,0.257,190.0
+General_Systemic,0.383,0.329,0.354,210.0
+Musculoskeletal,0.252,0.215,0.232,144.0
+Nervous_System,0.109,0.075,0.089,160.0
+Other_SOCs,0.517,0.525,0.521,141.0
+Skin,0.336,0.322,0.329,115.0
+Vaccination_Site,0.447,0.583,0.506,180.0
+accuracy,0.33,0.33,0.33,0.33
+macro avg,0.32,0.329,0.322,1340.0
+weighted avg,0.319,0.33,0.322,1340.0

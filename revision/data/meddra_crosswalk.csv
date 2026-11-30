@@ -1,0 +1,122 @@
+adverse_effect,meddra_pt,meddra_soc,to_verify,coding_note,analysis_class,n_records,sources,source_grouping
+Cardiac side effects,Cardiac disorder,Cardiac disorders,1,Non-specific source term,CardioRespiratory_Vascular,3,Multinational (6 Arab countries),Systemic reaction
+Cough,Cough,"Respiratory, thoracic and mediastinal disorders",0,,CardioRespiratory_Vascular,13,"Brazil, Iran, Japan",Respiratory | Systemic reaction
+Breathing difficulties,Dyspnoea,"Respiratory, thoracic and mediastinal disorders",0,,CardioRespiratory_Vascular,3,Multinational (6 Arab countries),Systemic reaction
+Dyspnea,Dyspnoea,"Respiratory, thoracic and mediastinal disorders",0,,CardioRespiratory_Vascular,4,Japan,Systemic reaction
+Shortness of breath,Dyspnoea,"Respiratory, thoracic and mediastinal disorders",0,,CardioRespiratory_Vascular,21,"Bangladesh, Ethiopia, Iran",Respiratory | Systemic (Respiratory) | Systemic reaction
+Stuffy nose,Nasal congestion,"Respiratory, thoracic and mediastinal disorders",0,,CardioRespiratory_Vascular,4,Japan,Systemic reaction
+Mouth and throat discomfort,Oropharyngeal discomfort,"Respiratory, thoracic and mediastinal disorders",1,,CardioRespiratory_Vascular,4,Japan,Systemic reaction
+Sore throat,Oropharyngeal pain,"Respiratory, thoracic and mediastinal disorders",0,,CardioRespiratory_Vascular,4,Japan,Systemic reaction
+Pharyngeal swelling,Pharyngeal swelling,"Respiratory, thoracic and mediastinal disorders",0,,CardioRespiratory_Vascular,1,Ethiopia,Systemic (Respiratory)
+Running nose,Rhinorrhoea,"Respiratory, thoracic and mediastinal disorders",0,,CardioRespiratory_Vascular,3,Multinational (6 Arab countries),Systemic reaction
+Runny nose,Rhinorrhoea,"Respiratory, thoracic and mediastinal disorders",0,,CardioRespiratory_Vascular,12,Bangladesh,Respiratory
+Snot,Rhinorrhoea,"Respiratory, thoracic and mediastinal disorders",1,Translated source term,CardioRespiratory_Vascular,4,Japan,Systemic reaction
+Sneeze,Sneezing,"Respiratory, thoracic and mediastinal disorders",0,,CardioRespiratory_Vascular,4,Japan,Systemic reaction
+Hot flash,Hot flush,Vascular disorders,0,,CardioRespiratory_Vascular,4,Japan,Systemic reaction
+Thrombosis,Thrombosis,Vascular disorders,0,,CardioRespiratory_Vascular,15,"Bangladesh, Multinational (6 Arab countries)",Cardiovascular | Systemic reaction
+Abdominal discomfort,Abdominal discomfort,Gastrointestinal disorders,0,,Gastrointestinal,4,Japan,Systemic reaction
+Stomach ache,Abdominal pain upper,Gastrointestinal disorders,0,,Gastrointestinal,4,Japan,Systemic reaction
+Stomach pain (persistence),Abdominal pain upper,Gastrointestinal disorders,0,,Gastrointestinal,3,Multinational (6 Arab countries),Systemic reaction
+Constipation,Constipation,Gastrointestinal disorders,0,,Gastrointestinal,4,Japan,Systemic reaction
+Diarrhea,Diarrhoea,Gastrointestinal disorders,0,,Gastrointestinal,18,"Bangladesh, Brazil, Ethiopia, Japan",Gastrointestinal | Systemic (Gastrointestinal) | Systemic reaction
+Loose stool,Diarrhoea,Gastrointestinal disorders,1,,Gastrointestinal,4,Japan,Systemic reaction
+Lip swelling,Lip swelling,Gastrointestinal disorders,0,,Gastrointestinal,1,Ethiopia,Systemic (Skin/Soft Tissue)
+Nausea,Nausea,Gastrointestinal disorders,0,,Gastrointestinal,26,"Bangladesh, Brazil, Ethiopia, Iran, Japan",Gastrointestinal | Systemic (Gastrointestinal) | Systemic reaction
+Nausea/vomiting,Nausea,Gastrointestinal disorders,0,Combined term; coded to first term,Gastrointestinal,3,Multinational (6 Arab countries),Systemic reaction
+Stomatitis,Stomatitis,Gastrointestinal disorders,0,,Gastrointestinal,4,Japan,Systemic reaction
+Vomiting,Vomiting,Gastrointestinal disorders,0,,Gastrointestinal,25,"Bangladesh, Ethiopia, Iran, Japan",Gastrointestinal | Systemic (Gastrointestinal) | Systemic reaction
+Chest pain,Chest pain,General disorders and administration site conditions,0,MedDRA primary SOC of Chest pain is General disorders,General_Systemic,8,"Ethiopia, Japan, Multinational (6 Arab countries)",Systemic (Cardiovascular) | Systemic reaction
+Chills,Chills,General disorders and administration site conditions,0,,General_Systemic,22,"Bangladesh, Brazil, Ethiopia, Iran",General | Systemic (General) | Systemic reaction
+Chills (pathological),Chills,General disorders and administration site conditions,0,,General_Systemic,4,Japan,Systemic reaction
+Shivering,Chills,General disorders and administration site conditions,0,,General_Systemic,4,Japan,Systemic reaction
+Fatigue,Fatigue,General disorders and administration site conditions,0,,General_Systemic,8,"Ethiopia, Japan, Multinational (6 Arab countries)",Systemic (General) | Systemic reaction
+Fatigue/tiredness,Fatigue,General disorders and administration site conditions,0,,General_Systemic,1,Brazil,General
+Body aches,Pain,General disorders and administration site conditions,0,,General_Systemic,3,Multinational (6 Arab countries),Systemic reaction
+Peripheral coolness (cold hands/feet),Peripheral coldness,General disorders and administration site conditions,1,,General_Systemic,4,Japan,Systemic reaction
+37.5 °C or higher fever,Pyrexia,General disorders and administration site conditions,0,Temperature threshold kept in source term,General_Systemic,4,Japan,Systemic reaction
+38 °C or higher fever,Pyrexia,General disorders and administration site conditions,0,Temperature threshold kept in source term,General_Systemic,4,Japan,Systemic reaction
+Fever,Pyrexia,General disorders and administration site conditions,0,,General_Systemic,22,"Bangladesh, Brazil, Ethiopia, Iran",General | Systemic (General) | Systemic reaction
+Fever /chills,Pyrexia,General disorders and administration site conditions,0,Combined term; coded to first term,General_Systemic,3,Multinational (6 Arab countries),Systemic reaction
+Fever or chills,Pyrexia,General disorders and administration site conditions,0,Combined term; coded to first term,General_Systemic,5,Denmark,Systemic
+Heaviness in injected hand,Sensation of heaviness,General disorders and administration site conditions,1,Injected limb,General_Systemic,12,Bangladesh,Musculoskeletal
+Facial swelling,Swelling face,General disorders and administration site conditions,1,,General_Systemic,1,Ethiopia,Systemic (Skin/Soft Tissue)
+Arthralgia (Joint pain),Arthralgia,Musculoskeletal and connective tissue disorders,0,,Musculoskeletal,1,Ethiopia,Systemic (Musculoskeletal)
+Joint pain,Arthralgia,Musculoskeletal and connective tissue disorders,0,,Musculoskeletal,4,Japan,Systemic reaction
+Back pain,Back pain,Musculoskeletal and connective tissue disorders,0,,Musculoskeletal,4,Japan,Systemic reaction
+Limb discomfort,Limb discomfort,Musculoskeletal and connective tissue disorders,1,,Musculoskeletal,4,Japan,Systemic reaction
+Muscle weakness,Muscular weakness,Musculoskeletal and connective tissue disorders,0,,Musculoskeletal,4,Japan,Systemic reaction
+Transient arm weakness,Muscular weakness,Musculoskeletal and connective tissue disorders,1,Source places it under neurological,Musculoskeletal,1,Ethiopia,Systemic (Neurological)
+Musculoskeletal discomfort,Musculoskeletal discomfort,Musculoskeletal and connective tissue disorders,0,,Musculoskeletal,4,Japan,Systemic reaction
+Bone pain and myalgia,Myalgia,Musculoskeletal and connective tissue disorders,0,Combined term; coded to first muscle term,Musculoskeletal,3,Multinational (6 Arab countries),Systemic reaction
+Muscle pain,Myalgia,Musculoskeletal and connective tissue disorders,0,,Musculoskeletal,4,Japan,Systemic reaction
+Muscle/joint pain,Myalgia,Musculoskeletal and connective tissue disorders,0,Combined term; coded to first term,Musculoskeletal,5,Denmark,Musculoskeletal
+Myalgia,Myalgia,Musculoskeletal and connective tissue disorders,0,,Musculoskeletal,20,"Bangladesh, Iran",Musculoskeletal | Systemic reaction
+Myalgia (Muscle pain),Myalgia,Musculoskeletal and connective tissue disorders,0,,Musculoskeletal,1,Ethiopia,Systemic (Musculoskeletal)
+Limb pain,Pain in extremity,Musculoskeletal and connective tissue disorders,0,,Musculoskeletal,5,"Brazil, Japan",Musculoskeletal | Systemic reaction
+Pain in injected hand,Pain in extremity,Musculoskeletal and connective tissue disorders,1,Injected limb,Musculoskeletal,12,Bangladesh,Musculoskeletal
+Loss of taste and/or smell,Ageusia,Nervous system disorders,0,Combined term; coded to first term,Nervous_System,3,Multinational (6 Arab countries),Systemic reaction
+Anosmia,Anosmia,Nervous system disorders,0,,Nervous_System,1,Brazil,Neurological
+Dizziness,Dizziness,Nervous system disorders,0,,Nervous_System,1,Ethiopia,Systemic (Neurological)
+Dizzy,Dizziness,Nervous system disorders,0,,Nervous_System,4,Japan,Systemic reaction
+Facial paralysis,Facial paralysis,Nervous system disorders,0,,Nervous_System,1,Brazil,Neurological
+Gillian-Barrie syndrome,Guillain-Barre syndrome,Nervous system disorders,0,Spelling as in source,Nervous_System,3,Multinational (6 Arab countries),Systemic reaction
+Myelitis/Guillain Barre,Guillain-Barre syndrome,Nervous system disorders,0,Combined term; coded to the named syndrome,Nervous_System,1,Brazil,Neurological
+Headache,Headache,Nervous system disorders,0,,Nervous_System,29,"Bangladesh, Brazil, Ethiopia, Iran, Japan, Multinational (6 Arab countries)",Neurological | Systemic (Neurological) | Systemic reaction
+Blunt feeling,Hypoaesthesia,Nervous system disorders,1,Translated source term,Nervous_System,4,Japan,Systemic reaction
+Numbness,Hypoaesthesia,Nervous system disorders,0,,Nervous_System,4,Japan,Systemic reaction
+Olfactory disorder,Parosmia,Nervous system disorders,1,Source term does not say loss or distortion,Nervous_System,20,"Bangladesh, Iran",Neurological | Systemic reaction
+Convulsions,Seizure,Nervous system disorders,0,,Nervous_System,3,Multinational (6 Arab countries),Systemic reaction
+Sleepy in the daytime,Somnolence,Nervous system disorders,0,,Nervous_System,4,Japan,Systemic reaction
+Pain of lymph nodes,Lymph node pain,Blood and lymphatic system disorders,0,,Other_SOCs,4,Japan,Systemic reaction
+Enlarged lymph node,Lymphadenopathy,Blood and lymphatic system disorders,0,,Other_SOCs,1,Ethiopia,Local (Lymphatic)
+Lymphadenopathy,Lymphadenopathy,Blood and lymphatic system disorders,0,,Other_SOCs,2,Multinational (6 Arab countries),Systemic reaction
+Swelling of lymph nodes,Lymphadenopathy,Blood and lymphatic system disorders,0,,Other_SOCs,4,Japan,Systemic reaction
+Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,0,,Other_SOCs,3,Multinational (6 Arab countries),Systemic reaction
+Auditory changes,Hearing impaired,Ear and labyrinth disorders,1,Non-specific source term,Other_SOCs,3,Multinational (6 Arab countries),Systemic reaction
+Eye pain,Eye pain,Eye disorders,0,,Other_SOCs,4,Japan,Systemic reaction
+Eye swelling,Eye swelling,Eye disorders,0,,Other_SOCs,1,Ethiopia,Systemic (Ophthalmic)
+Visual disturbance,Visual impairment,Eye disorders,1,Non-specific source term,Other_SOCs,3,Multinational (6 Arab countries),Systemic reaction
+Liver function disturbance,Hepatic function abnormal,Hepatobiliary disorders,1,Non-specific source term,Other_SOCs,3,Multinational (6 Arab countries),Systemic reaction
+Anaphylactic reaction,Anaphylactic reaction,Immune system disorders,0,,Other_SOCs,1,Ethiopia,Systemic (Immunological)
+Auto-immune diseases,Autoimmune disorder,Immune system disorders,1,Non-specific source term,Other_SOCs,3,Multinational (6 Arab countries),Systemic reaction
+Hypersensitivity,Hypersensitivity,Immune system disorders,0,,Other_SOCs,3,Multinational (6 Arab countries),Systemic reaction
+Herpes zoster,Herpes zoster,Infections and infestations,0,,Other_SOCs,1,Brazil,Skin
+Blood sugar disturbance,Blood glucose abnormal,Investigations,1,Non-specific source term,Other_SOCs,3,Multinational (6 Arab countries),Systemic reaction
+Blood pressure disturbance,Blood pressure fluctuation,Investigations,1,Non-specific source term,Other_SOCs,3,Multinational (6 Arab countries),Systemic reaction
+Loss of appetite,Decreased appetite,Metabolism and nutrition disorders,0,,Other_SOCs,4,Japan,Systemic reaction
+Water retention,Fluid retention,Metabolism and nutrition disorders,1,,Other_SOCs,3,Multinational (6 Arab countries),Systemic reaction
+Pregnancy changes,Complication of pregnancy,"Pregnancy, puerperium and perinatal conditions",1,Non-specific source term,Other_SOCs,3,Multinational (6 Arab countries),Systemic reaction
+Insomnia,Insomnia,Psychiatric disorders,0,,Other_SOCs,4,Japan,Systemic reaction
+Neuro-psychiatric disturbance,Neuropsychiatric symptoms,Psychiatric disorders,1,Non-specific source term,Other_SOCs,3,Multinational (6 Arab countries),Systemic reaction
+Sleep disturbance,Sleep disorder,Psychiatric disorders,0,,Other_SOCs,4,"Ethiopia, Multinational (6 Arab countries)",Systemic (Neurological) | Systemic reaction
+Kidney function disturbance,Renal impairment,Renal and urinary disorders,1,Non-specific source term,Other_SOCs,3,Multinational (6 Arab countries),Systemic reaction
+Lactating changes,Lactation disorder,Reproductive system and breast disorders,1,Non-specific source term,Other_SOCs,3,Multinational (6 Arab countries),Systemic reaction
+Menstrual changes,Menstrual disorder,Reproductive system and breast disorders,0,,Other_SOCs,3,Multinational (6 Arab countries),Systemic reaction
+Hair falls /whitening,Alopecia,Skin and subcutaneous tissue disorders,0,Combined term; coded to first term,Skin,3,Multinational (6 Arab countries),Systemic reaction
+Eczema (long-term rash),Eczema,Skin and subcutaneous tissue disorders,0,,Skin,4,Japan,Systemic reaction
+Hyperhidrosis,Hyperhidrosis,Skin and subcutaneous tissue disorders,0,,Skin,4,Japan,Systemic reaction
+Body itching,Pruritus,Skin and subcutaneous tissue disorders,0,,Skin,1,Ethiopia,Systemic (Skin)
+Itching,Pruritus,Skin and subcutaneous tissue disorders,0,,Skin,1,Brazil,Skin
+Itchy skin,Pruritus,Skin and subcutaneous tissue disorders,0,Onset >6 months in source,Skin,12,Bangladesh,Skin
+Psoriasis,Psoriasis,Skin and subcutaneous tissue disorders,0,Onset >6 months in source,Skin,12,Bangladesh,Skin
+Body rash,Rash,Skin and subcutaneous tissue disorders,0,,Skin,1,Ethiopia,Systemic (Skin)
+Skin disorders,Skin disorder,Skin and subcutaneous tissue disorders,1,Non-specific source term,Skin,3,Multinational (6 Arab countries),Systemic reaction
+Urticaria,Urticaria,Skin and subcutaneous tissue disorders,0,Onset >6 months in source (Bangladesh),Skin,12,Bangladesh,Skin
+Urticaria (rash),Urticaria,Skin and subcutaneous tissue disorders,0,,Skin,4,Japan,Systemic reaction
+Discharge,Vaccination site discharge,General disorders and administration site conditions,1,Listed under local reactions in source,Vaccination_Site,1,Ethiopia,Local (Skin)
+Erythema,Vaccination site erythema,General disorders and administration site conditions,0,Listed under local reactions in source,Vaccination_Site,1,Ethiopia,Local (Skin)
+Redness and inflammation,Vaccination site erythema,General disorders and administration site conditions,0,Source groups it under skin (Bangladesh) or local (Iran),Vaccination_Site,20,"Bangladesh, Iran",Local reaction | Skin
+Vaccination site becomes red,Vaccination site erythema,General disorders and administration site conditions,0,,Vaccination_Site,4,Japan,Local reaction
+Internal bleeding in vaccination site,Vaccination site haemorrhage,General disorders and administration site conditions,0,,Vaccination_Site,4,Japan,Local reaction
+Vaccination site becomes hard,Vaccination site induration,General disorders and administration site conditions,0,,Vaccination_Site,4,Japan,Local reaction
+Movement disorder (can't raise arm),Vaccination site movement impairment,General disorders and administration site conditions,1,Listed under local reactions in source,Vaccination_Site,4,Japan,Local reaction
+Pain at injection site,Vaccination site pain,General disorders and administration site conditions,0,,Vaccination_Site,1,Ethiopia,Local (Musculoskeletal/Skin)
+Pain at the injection site,Vaccination site pain,General disorders and administration site conditions,0,Source groups it under skin (Bangladesh) or local (Iran),Vaccination_Site,20,"Bangladesh, Iran",Local reaction | Skin
+Pain in vaccination site,Vaccination site pain,General disorders and administration site conditions,0,,Vaccination_Site,4,Japan,Local reaction
+Itching of vaccination site,Vaccination site pruritus,General disorders and administration site conditions,0,,Vaccination_Site,4,Japan,Local reaction
+Pruritus,Vaccination site pruritus,General disorders and administration site conditions,1,Listed under local reactions in source,Vaccination_Site,1,Ethiopia,Local (Skin)
+Rash,Vaccination site rash,General disorders and administration site conditions,1,Listed under local reactions in source,Vaccination_Site,1,Ethiopia,Local (Skin)
+Local swelling/pain,Vaccination site swelling,General disorders and administration site conditions,0,Combined term; coded to first term,Vaccination_Site,1,Brazil,Skin
+Swelling,Vaccination site swelling,General disorders and administration site conditions,1,"Listed with local reactions in both sources (Bangladesh, Ethiopia)",Vaccination_Site,13,"Bangladesh, Ethiopia",Local (Skin/Soft Tissue) | Skin
+Swelling of vaccination site,Vaccination site swelling,General disorders and administration site conditions,0,,Vaccination_Site,4,Japan,Local reaction
+Vaccination site becomes hot,Vaccination site warmth,General disorders and administration site conditions,0,,Vaccination_Site,4,Japan,Local reaction

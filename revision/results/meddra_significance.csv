@@ -1,0 +1,11 @@
+test,model_A,model_B,metric,mean_diff,p_value
+Wilcoxon (10 seeds),XGBoost,Majority baseline,acc,0.1731,0.002
+Wilcoxon (10 seeds),XGBoost,Majority baseline,f1_macro,0.2847,0.002
+Wilcoxon (10 seeds),XGBoost,Logistic Regression,acc,0.0269,0.1309
+Wilcoxon (10 seeds),XGBoost,Logistic Regression,f1_macro,0.028,0.2754
+Wilcoxon (10 seeds),XGBoost,Random Forest,acc,0.0254,0.1719
+Wilcoxon (10 seeds),XGBoost,Random Forest,f1_macro,0.0264,0.1055
+Wilcoxon (10 seeds),XGBoost,Gradient Boosting,acc,0.0201,0.1289
+Wilcoxon (10 seeds),XGBoost,Gradient Boosting,f1_macro,0.0168,0.2324
+McNemar exact (seed 0),XGBoost,Majority baseline,per-record correctness,,0.0195
+McNemar exact (seed 0),XGBoost,Logistic Regression,per-record correctness,,1.0

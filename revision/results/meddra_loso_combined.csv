@@ -1,0 +1,8 @@
+held_out_source,country,n_test,Majority baseline | all,Random Forest | no region,SVM (RBF) | all,SVM (RBF) | no region,XGBoost | all,XGBoost | no region
+"Sharif et al. 2024, Sci Rep 14:23794",Bangladesh,228,0.0,0.2763,0.2632,0.2325,0.2149,0.2456
+"Nogawa et al. 2023, Sci Rep 13:20820",Japan,204,0.1373,0.1373,0.1569,0.1569,0.152,0.1029
+"Amer et al. 2024, Sci Rep 14:4785",Multinational (6 Arab countries),98,0.1224,0.2143,0.1531,0.2143,0.1429,0.1429
+"Mirnia et al. 2024, Sci Rep 14:4086",Iran,88,0.1818,0.25,0.2614,0.1591,0.2614,0.1932
+"Abera et al. 2024, Sci Rep 14:3255",Ethiopia,28,0.1786,0.3571,0.1786,0.2857,0.2857,0.25
+"Ballestero et al. 2022, einstein 20:eAO0067",Brazil,14,0.2143,0.2857,0.3571,0.3571,0.2143,0.1429
+"O'Regan et al. 2024, npj Vaccines 9:52",Denmark,10,0.5,0.3,0.0,0.0,0.0,0.0

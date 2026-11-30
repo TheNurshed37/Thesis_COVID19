@@ -1,0 +1,24 @@
+,,acc,acc,f1_macro,f1_macro
+,,mean,std,mean,std
+model,variant,,,,
+Random Forest,+ bootstrap balancing (training only),0.3194,0.0516,0.3127,0.0521
+Random Forest,full features,0.3045,0.0511,0.2922,0.0457
+Random Forest,without dose,0.3321,0.0343,0.3185,0.0325
+Random Forest,without frequency_pct and freq_bin,0.1985,0.0264,0.1795,0.0283
+Random Forest,without platform,0.3119,0.0429,0.3038,0.0405
+Random Forest,without region,0.2918,0.0508,0.2778,0.0431
+Random Forest,without severity,0.2619,0.0546,0.2522,0.0488
+SVM (RBF),+ bootstrap balancing (training only),0.3149,0.0592,0.3097,0.0597
+SVM (RBF),full features,0.3127,0.0426,0.3024,0.041
+SVM (RBF),without dose,0.3299,0.0408,0.3081,0.0378
+SVM (RBF),without frequency_pct and freq_bin,0.2082,0.0373,0.1885,0.0333
+SVM (RBF),without platform,0.3067,0.0351,0.2967,0.0333
+SVM (RBF),without region,0.2963,0.0471,0.2702,0.0412
+SVM (RBF),without severity,0.2903,0.0264,0.277,0.026
+XGBoost,+ bootstrap balancing (training only),0.3216,0.0417,0.3174,0.0426
+XGBoost,full features,0.3299,0.0575,0.3186,0.0561
+XGBoost,without dose,0.3388,0.0401,0.3251,0.0398
+XGBoost,without frequency_pct and freq_bin,0.2157,0.034,0.1761,0.0306
+XGBoost,without platform,0.3216,0.0403,0.3129,0.0381
+XGBoost,without region,0.2881,0.0501,0.2789,0.0488
+XGBoost,without severity,0.2776,0.0429,0.2753,0.0406

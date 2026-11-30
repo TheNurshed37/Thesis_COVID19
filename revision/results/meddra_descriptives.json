@@ -1,0 +1,33 @@
+{
+ "n": 670,
+ "freq_median": 6.95,
+ "freq_mean": 21.99,
+ "freq_sd": 28.23,
+ "rs_mean": 0.663,
+ "rs_sd": 0.298,
+ "rs_min": 0.4,
+ "rs_max": 1.4,
+ "dose": {
+  "1": 263,
+  "2": 280,
+  "3": 127
+ },
+ "ae_terms": 121,
+ "vaccine_names": 19,
+ "rs_by_class": {
+  "CardioRespiratory_Vascular": 0.648,
+  "Gastrointestinal": 0.531,
+  "General_Systemic": 0.77,
+  "Musculoskeletal": 0.706,
+  "Nervous_System": 0.704,
+  "Other_SOCs": 0.537,
+  "Skin": 0.768,
+  "Vaccination_Site": 0.662
+ },
+ "rs_by_platform": {
+  "Inactivated": 0.67,
+  "Mixed": 0.734,
+  "Viral Vector": 0.689,
+  "mRNA": 0.636
+ }
+}

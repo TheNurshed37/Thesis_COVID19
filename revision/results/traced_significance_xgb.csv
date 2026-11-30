@@ -1,7 +1,0 @@
-model_A,model_B,metric,mean_diff,p_value
-XGBoost,Majority baseline,acc,0.1142,0.002
-XGBoost,Majority baseline,f1_macro,0.3513,0.002
-XGBoost,SVM (RBF),acc,0.0754,0.002
-XGBoost,SVM (RBF),f1_macro,-0.0021,0.9219
-XGBoost,Random Forest,acc,0.0381,0.002
-XGBoost,Random Forest,f1_macro,0.0014,1.0

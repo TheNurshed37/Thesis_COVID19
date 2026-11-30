@@ -1,0 +1,9 @@
+country,CardioRespiratory_Vascular,Gastrointestinal,General_Systemic,Musculoskeletal,Nervous_System,Other_SOCs,Skin,Vaccination_Site,All
+Bangladesh,36,36,36,24,24,0,36,36,228
+Brazil,1,2,3,1,4,1,1,1,14
+Denmark,0,0,5,5,0,0,0,0,10
+Ethiopia,2,4,5,3,2,4,2,6,28
+Iran,16,16,16,8,16,0,0,16,88
+Japan,32,32,28,28,20,20,12,32,204
+Multinational (6 Arab countries),12,6,12,3,12,47,6,0,98
+All,99,96,105,72,78,72,57,91,670

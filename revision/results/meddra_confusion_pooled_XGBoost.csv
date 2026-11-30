@@ -1,0 +1,9 @@
+,CardioRespiratory_Vascular,Gastrointestinal,General_Systemic,Musculoskeletal,Nervous_System,Other_SOCs,Skin,Vaccination_Site
+CardioRespiratory_Vascular,63,49,18,11,23,18,9,9
+Gastrointestinal,56,51,6,14,22,14,8,19
+General_Systemic,16,23,69,30,17,6,18,31
+Musculoskeletal,18,12,39,31,12,2,4,26
+Nervous_System,32,37,23,18,12,16,4,18
+Other_SOCs,20,19,4,6,14,74,4,0
+Skin,11,8,15,3,3,11,37,27
+Vaccination_Site,16,8,6,10,7,2,26,105

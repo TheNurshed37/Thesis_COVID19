@@ -1,0 +1,6 @@
+variable,chi2,dof,p_value
+organ_system_meddra,0.083,7,1.0
+severity_standardized,1.394,2,0.498
+vaccine_platform,0.065,3,0.9957
+region,1.626,5,0.898
+dose_number,2.867,2,0.2385

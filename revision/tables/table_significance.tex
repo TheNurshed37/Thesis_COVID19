@@ -7,22 +7,18 @@
 \begin{tabular}{|L{2.6cm}|L{3.4cm}|L{3.0cm}|M{2.8cm}|M{1.5cm}|}
 \hline
 \textbf{Model A} & \textbf{Model B} & \textbf{Metric} & \textbf{Mean diff. (A$-$B)} & \textbf{$p$} \\ \hline
-SVM (RBF) & Majority (baseline) & Accuracy & +0.039 & 0.031 \\ \hline
-SVM (RBF) & Majority (baseline) & Macro-F1 & +0.353 & 0.002 \\ \hline
-SVM (RBF) & Logistic Regression & Accuracy & +0.015 & 0.315 \\ \hline
-SVM (RBF) & Logistic Regression & Macro-F1 & +0.016 & 0.557 \\ \hline
-SVM (RBF) & Random Forest & Accuracy & $-$0.037 & 0.004 \\ \hline
-SVM (RBF) & Random Forest & Macro-F1 & +0.003 & 0.846 \\ \hline
-SVM (RBF) & Gradient Boosting & Accuracy & $-$0.057 & 0.004 \\ \hline
-SVM (RBF) & Gradient Boosting & Macro-F1 & +0.026 & 0.492 \\ \hline
-XGBoost & Majority (baseline) & Accuracy & +0.114 & 0.002 \\ \hline
-XGBoost & Majority (baseline) & Macro-F1 & +0.351 & 0.002 \\ \hline
-XGBoost & SVM (RBF) & Accuracy & +0.075 & 0.002 \\ \hline
-XGBoost & SVM (RBF) & Macro-F1 & $-$0.002 & 0.922 \\ \hline
-XGBoost & Random Forest & Accuracy & +0.038 & 0.002 \\ \hline
-XGBoost & Random Forest & Macro-F1 & +0.001 & 1.000 \\ \hline
-SVM (RBF) & Majority (baseline) & McNemar (split 0) & -- & 0.443 \\ \hline
-SVM (RBF) & Logistic Regression & McNemar (split 0) & -- & 0.845 \\ \hline
+XGBoost & Majority (baseline) & Accuracy & +0.173 & 0.002 \\ \hline
+XGBoost & Majority (baseline) & Macro-F1 & +0.285 & 0.002 \\ \hline
+XGBoost & Logistic Regression & Accuracy & +0.027 & 0.131 \\ \hline
+XGBoost & Logistic Regression & Macro-F1 & +0.028 & 0.275 \\ \hline
+XGBoost & Random Forest & Accuracy & +0.025 & 0.172 \\ \hline
+XGBoost & Random Forest & Macro-F1 & +0.026 & 0.105 \\ \hline
+XGBoost & Gradient Boosting & Accuracy & +0.020 & 0.129 \\ \hline
+XGBoost & Gradient Boosting & Macro-F1 & +0.017 & 0.232 \\ \hline
+XGBoost & SVM (RBF) & Accuracy & +0.017 & 0.246 \\ \hline
+XGBoost & SVM (RBF) & Macro-F1 & +0.016 & 0.232 \\ \hline
+XGBoost & Majority (baseline) & McNemar (split 0) & -- & 0.019 \\ \hline
+XGBoost & Logistic Regression & McNemar (split 0) & -- & 1.000 \\ \hline
 \end{tabular}
 \par\smallskip
 \parbox{\linewidth}{\footnotesize With 10 paired splits the smallest attainable Wilcoxon $p$ is 0.002.}
