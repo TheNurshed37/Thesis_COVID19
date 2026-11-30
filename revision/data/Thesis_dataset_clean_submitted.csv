@@ -1,0 +1,878 @@
+country,region,vaccine_name_original,vaccine_platform,dose_number,adverse_effect,frequency_pct,organ_system_original,severity_original,organ_system_meddra,severity_standardized
+Brazil,South America,Pfizer/BioNTech,mRNA,1.0,Local swelling/pain,34.8,Skin,Mild,Skin,Mild
+Brazil,South America,Pfizer/BioNTech,mRNA,1.0,Fatigue/tiredness,21.5,General,Moderate,Systemic,Moderate
+Brazil,South America,Pfizer/BioNTech,mRNA,1.0,Fever,14.0,General,Moderate,Systemic,Moderate
+Brazil,South America,Pfizer/BioNTech,mRNA,1.0,Headache,22.6,Neurological,Moderate,Neurological,Moderate
+Brazil,South America,Pfizer/BioNTech,mRNA,1.0,Limb pain,16.5,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Brazil,South America,Pfizer/BioNTech,mRNA,1.0,Nausea,0.5,Gastrointestinal,Mild,Gastrointestinal,Mild
+Brazil,South America,Pfizer/BioNTech,mRNA,1.0,Cough,1.8,Respiratory,Mild,CardioRespiratory,Mild
+Brazil,South America,Pfizer/BioNTech,mRNA,1.0,Diarrhea,0.4,Gastrointestinal,Mild,Gastrointestinal,Mild
+Brazil,South America,Pfizer/BioNTech,mRNA,1.0,Chills,0.7,General,Mild,Systemic,Mild
+Brazil,South America,Pfizer/BioNTech,mRNA,1.0,Itching,0.2,Skin,Mild,Skin,Mild
+Brazil,South America,Pfizer/BioNTech,mRNA,1.0,Facial paralysis,0.0,Neurological,Severe,Neurological,Severe
+Brazil,South America,Pfizer/BioNTech,mRNA,1.0,Myelitis/Guillain Barre,0.3,Neurological,Severe,Neurological,Severe
+Brazil,South America,Pfizer/BioNTech,mRNA,1.0,Anosmia,0.4,Neurological,Moderate,Neurological,Moderate
+Brazil,South America,Pfizer/BioNTech,mRNA,1.0,Herpes zoster,0.1,Skin,Moderate,Skin,Moderate
+Brazil,South America,Oxford/AstraZeneca,Viral Vector,1.0,Local swelling/pain,34.8,Skin,Mild,Skin,Mild
+Brazil,South America,Oxford/AstraZeneca,Viral Vector,1.0,Fatigue/tiredness,21.5,General,Moderate,Systemic,Moderate
+Brazil,South America,Oxford/AstraZeneca,Viral Vector,1.0,Fever,14.0,General,Moderate,Systemic,Moderate
+Brazil,South America,Oxford/AstraZeneca,Viral Vector,1.0,Headache,22.6,Neurological,Moderate,Neurological,Moderate
+Brazil,South America,Oxford/AstraZeneca,Viral Vector,1.0,Limb pain,16.5,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Brazil,South America,Oxford/AstraZeneca,Viral Vector,1.0,Nausea,0.5,Gastrointestinal,Mild,Gastrointestinal,Mild
+Brazil,South America,Oxford/AstraZeneca,Viral Vector,1.0,Cough,1.8,Respiratory,Mild,CardioRespiratory,Mild
+Brazil,South America,Oxford/AstraZeneca,Viral Vector,1.0,Diarrhea,0.4,Gastrointestinal,Mild,Gastrointestinal,Mild
+Brazil,South America,Oxford/AstraZeneca,Viral Vector,1.0,Chills,0.7,General,Mild,Systemic,Mild
+Brazil,South America,Oxford/AstraZeneca,Viral Vector,1.0,Itching,0.2,Skin,Mild,Skin,Mild
+Brazil,South America,Oxford/AstraZeneca,Viral Vector,1.0,Facial paralysis,0.0,Neurological,Severe,Neurological,Severe
+Brazil,South America,Oxford/AstraZeneca,Viral Vector,1.0,Myelitis/Guillain Barre,0.3,Neurological,Severe,Neurological,Severe
+Brazil,South America,Oxford/AstraZeneca,Viral Vector,1.0,Anosmia,0.4,Neurological,Moderate,Neurological,Moderate
+Brazil,South America,Oxford/AstraZeneca,Viral Vector,1.0,Herpes zoster,0.1,Skin,Moderate,Skin,Moderate
+Brazil,South America,Sinovac,Inactivated,1.0,Local swelling/pain,34.8,Skin,Mild,Skin,Mild
+Brazil,South America,Sinovac,Inactivated,1.0,Fatigue/tiredness,21.5,General,Moderate,Systemic,Moderate
+Brazil,South America,Sinovac,Inactivated,1.0,Fever,14.0,General,Moderate,Systemic,Moderate
+Brazil,South America,Sinovac,Inactivated,1.0,Headache,22.6,Neurological,Moderate,Neurological,Moderate
+Brazil,South America,Sinovac,Inactivated,1.0,Limb pain,16.5,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Brazil,South America,Sinovac,Inactivated,1.0,Nausea,0.5,Gastrointestinal,Mild,Gastrointestinal,Mild
+Brazil,South America,Sinovac,Inactivated,1.0,Cough,1.8,Respiratory,Mild,CardioRespiratory,Mild
+Brazil,South America,Sinovac,Inactivated,1.0,Diarrhea,0.4,Gastrointestinal,Mild,Gastrointestinal,Mild
+Brazil,South America,Sinovac,Inactivated,1.0,Chills,0.7,General,Mild,Systemic,Mild
+Brazil,South America,Sinovac,Inactivated,1.0,Itching,0.2,Skin,Mild,Skin,Mild
+Brazil,South America,Sinovac,Inactivated,1.0,Facial paralysis,0.0,Neurological,Severe,Neurological,Severe
+Brazil,South America,Sinovac,Inactivated,1.0,Myelitis/Guillain Barre,0.3,Neurological,Severe,Neurological,Severe
+Brazil,South America,Sinovac,Inactivated,1.0,Anosmia,0.4,Neurological,Moderate,Neurological,Moderate
+Brazil,South America,Sinovac,Inactivated,1.0,Herpes zoster,0.1,Skin,Moderate,Skin,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Pain at the injection site,95.6,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Redness and inflammation,52.0,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Swelling,23.4,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Pain in injected hand,31.0,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Heaviness in injected hand,57.7,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Fever,78.4,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Headache,60.4,Neurological,Moderate,Neurological,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Myalgia,74.8,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Chills,47.9,General,Mild,Systemic,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Nausea,38.2,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Vomiting,13.7,Gastrointestinal,Moderate,Gastrointestinal,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Shortness of breath,16.6,Respiratory,Moderate,CardioRespiratory,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Runny nose,2.6,Respiratory,Mild,CardioRespiratory,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Itchy skin,45.0,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Psoriasis,40.9,Skin,Moderate,Skin,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Urticaria,30.2,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Olfactory disorder,9.9,Neurological,Moderate,Neurological,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Diarrhea,8.2,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Thrombosis,3.7,Cardiovascular,Severe,CardioRespiratory,Severe
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,1.0,Other complications,20.5,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Pain at the injection site,54.1,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Redness and inflammation,10.7,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Swelling,7.5,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Pain in injected hand,49.1,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Heaviness in injected hand,17.0,Musculoskeletal,Mild,Musculoskeletal,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Fever,5.0,General,Mild,Systemic,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Headache,6.9,Neurological,Mild,Neurological,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Myalgia,10.7,Musculoskeletal,Mild,Musculoskeletal,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Chills,5.7,General,Mild,Systemic,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Nausea,8.8,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Vomiting,1.3,Gastrointestinal,Moderate,Gastrointestinal,Moderate
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Shortness of breath,5.0,Respiratory,Moderate,CardioRespiratory,Moderate
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Runny nose,0.6,Respiratory,Mild,CardioRespiratory,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Itchy skin,83.0,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Psoriasis,64.2,Skin,Moderate,Skin,Moderate
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Urticaria,54.1,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Olfactory disorder,11.3,Neurological,Moderate,Neurological,Moderate
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Diarrhea,1.9,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Thrombosis,0.0,Cardiovascular,Severe,CardioRespiratory,Severe
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,1.0,Other complications,20.1,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Pain at the injection site,42.5,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Redness and inflammation,34.7,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Swelling,40.4,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Pain in injected hand,31.8,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Heaviness in injected hand,23.3,Musculoskeletal,Mild,Musculoskeletal,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Fever,61.0,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Headache,44.4,Neurological,Moderate,Neurological,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Myalgia,48.5,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Chills,31.7,General,Mild,Systemic,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Nausea,27.2,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Vomiting,3.6,Gastrointestinal,Moderate,Gastrointestinal,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Shortness of breath,15.5,Respiratory,Moderate,CardioRespiratory,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Runny nose,1.6,Respiratory,Mild,CardioRespiratory,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Itchy skin,61.1,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Psoriasis,65.3,Skin,Moderate,Skin,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Urticaria,46.6,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Olfactory disorder,17.7,Neurological,Moderate,Neurological,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Diarrhea,10.7,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Thrombosis,3.5,Cardiovascular,Severe,CardioRespiratory,Severe
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,2.0,Other side effects,32.0,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Pain at the injection site,47.2,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Redness and inflammation,37.6,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Swelling,31.2,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Pain in injected hand,45.6,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Heaviness in injected hand,42.4,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Fever,20.0,General,Mild,Systemic,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Headache,27.2,Neurological,Mild,Neurological,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Myalgia,22.4,Musculoskeletal,Mild,Musculoskeletal,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Chills,32.8,General,Mild,Systemic,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Nausea,8.8,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Vomiting,6.4,Gastrointestinal,Moderate,Gastrointestinal,Moderate
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Shortness of breath,15.2,Respiratory,Moderate,CardioRespiratory,Moderate
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Runny nose,5.6,Respiratory,Mild,CardioRespiratory,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Itchy skin,76.0,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Psoriasis,80.8,Skin,Moderate,Skin,Moderate
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Urticaria,62.4,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Olfactory disorder,11.2,Neurological,Moderate,Neurological,Moderate
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Diarrhea,4.8,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Thrombosis,0.0,Cardiovascular,Severe,CardioRespiratory,Severe
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,2.0,Other side effects,28.0,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Pain at the injection site,86.4,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Redness and inflammation,89.8,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Swelling,94.1,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Pain in injected hand,99.2,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Heaviness in injected hand,89.8,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Fever,71.2,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Headache,78.0,Neurological,Moderate,Neurological,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Myalgia,72.0,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Chills,66.9,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Nausea,46.6,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Vomiting,11.9,Gastrointestinal,Moderate,Gastrointestinal,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Shortness of breath,32.2,Respiratory,Moderate,CardioRespiratory,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Runny nose,9.3,Respiratory,Mild,CardioRespiratory,Mild
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Itchy skin,57.6,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Psoriasis,66.9,Skin,Moderate,Skin,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Urticaria,88.1,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Olfactory disorder,19.5,Neurological,Moderate,Neurological,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Diarrhea,11.0,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Thrombosis,0.0,Cardiovascular,Severe,CardioRespiratory,Severe
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,2.0,Other side effects,65.3,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Pain at the injection site,66.1,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Redness and inflammation,67.7,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Swelling,34.7,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Pain in injected hand,46.8,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Heaviness in injected hand,35.5,Musculoskeletal,Mild,Musculoskeletal,Mild
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Fever,25.8,General,Mild,Systemic,Mild
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Headache,33.1,Neurological,Mild,Neurological,Mild
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Myalgia,31.5,Musculoskeletal,Mild,Musculoskeletal,Mild
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Chills,12.9,General,Mild,Systemic,Mild
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Nausea,16.9,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Vomiting,9.7,Gastrointestinal,Moderate,Gastrointestinal,Moderate
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Shortness of breath,18.5,Respiratory,Moderate,CardioRespiratory,Moderate
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Runny nose,7.3,Respiratory,Mild,CardioRespiratory,Mild
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Itchy skin,85.5,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Psoriasis,75.8,Skin,Moderate,Skin,Moderate
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Urticaria,87.1,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Olfactory disorder,15.3,Neurological,Moderate,Neurological,Moderate
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Diarrhea,3.2,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Thrombosis,0.0,Cardiovascular,Severe,CardioRespiratory,Severe
+Bangladesh,Asia,Sinovac,Inactivated,2.0,Other side effects,21.0,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Moderna,mRNA,2.0,Pain at the injection site,98.9,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Moderna,mRNA,2.0,Redness and inflammation,93.5,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Moderna,mRNA,2.0,Swelling,90.2,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Moderna,mRNA,2.0,Pain in injected hand,95.7,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Moderna,mRNA,2.0,Heaviness in injected hand,96.7,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Moderna,mRNA,2.0,Fever,98.9,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Moderna,mRNA,2.0,Headache,91.3,Neurological,Moderate,Neurological,Moderate
+Bangladesh,Asia,Moderna,mRNA,2.0,Myalgia,82.6,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Moderna,mRNA,2.0,Chills,88.0,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Moderna,mRNA,2.0,Nausea,81.5,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Moderna,mRNA,2.0,Vomiting,15.2,Gastrointestinal,Moderate,Gastrointestinal,Moderate
+Bangladesh,Asia,Moderna,mRNA,2.0,Shortness of breath,33.7,Respiratory,Moderate,CardioRespiratory,Moderate
+Bangladesh,Asia,Moderna,mRNA,2.0,Runny nose,13.0,Respiratory,Mild,CardioRespiratory,Mild
+Bangladesh,Asia,Moderna,mRNA,2.0,Itchy skin,80.4,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Moderna,mRNA,2.0,Psoriasis,88.0,Skin,Moderate,Skin,Moderate
+Bangladesh,Asia,Moderna,mRNA,2.0,Urticaria,85.9,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Moderna,mRNA,2.0,Olfactory disorder,27.2,Neurological,Moderate,Neurological,Moderate
+Bangladesh,Asia,Moderna,mRNA,2.0,Diarrhea,12.0,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Moderna,mRNA,2.0,Thrombosis,0.0,Cardiovascular,Severe,CardioRespiratory,Severe
+Bangladesh,Asia,Moderna,mRNA,2.0,Other side effects,78.3,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Pain at the injection site,73.8,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Redness and inflammation,64.3,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Swelling,75.9,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Pain in injected hand,57.4,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Heaviness in injected hand,55.1,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Fever,68.3,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Headache,36.4,Neurological,Mild,Neurological,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Myalgia,49.9,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Chills,36.6,General,Mild,Systemic,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Nausea,54.4,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Vomiting,20.6,Gastrointestinal,Moderate,Gastrointestinal,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Shortness of breath,10.2,Respiratory,Moderate,CardioRespiratory,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Runny nose,5.0,Respiratory,Mild,CardioRespiratory,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Itchy skin,81.6,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Psoriasis,83.0,Skin,Moderate,Skin,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Urticaria,76.6,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Olfactory disorder,33.6,Neurological,Moderate,Neurological,Moderate
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Diarrhea,5.0,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Thrombosis,5.7,Cardiovascular,Severe,CardioRespiratory,Severe
+Bangladesh,Asia,Oxford/AstraZeneca,Viral Vector,3.0,Other side effects,33.8,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Pain at the injection site,39.0,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Redness and inflammation,34.0,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Swelling,56.8,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Pain in injected hand,20.8,Musculoskeletal,Mild,Musculoskeletal,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Heaviness in injected hand,10.8,Musculoskeletal,Mild,Musculoskeletal,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Fever,35.5,General,Mild,Systemic,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Headache,47.5,Neurological,Mild,Neurological,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Myalgia,26.3,Musculoskeletal,Mild,Musculoskeletal,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Chills,13.9,General,Mild,Systemic,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Nausea,18.5,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Vomiting,5.8,Gastrointestinal,Moderate,Gastrointestinal,Moderate
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Shortness of breath,14.3,Respiratory,Moderate,CardioRespiratory,Moderate
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Runny nose,4.6,Respiratory,Mild,CardioRespiratory,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Itchy skin,79.5,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Psoriasis,83.4,Skin,Moderate,Skin,Moderate
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Urticaria,71.4,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Olfactory disorder,9.3,Neurological,Moderate,Neurological,Moderate
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Diarrhea,5.8,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Thrombosis,0.0,Cardiovascular,Severe,CardioRespiratory,Severe
+Bangladesh,Asia,Sinopharm BIBP,Inactivated,3.0,Other side effects,52.5,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Pain at the injection site,95.2,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Redness and inflammation,100.0,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Swelling,85.7,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Pain in injected hand,90.5,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Heaviness in injected hand,90.5,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Fever,100.0,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Headache,95.2,Neurological,Moderate,Neurological,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Myalgia,76.2,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Chills,85.7,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Nausea,66.7,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Vomiting,28.6,Gastrointestinal,Moderate,Gastrointestinal,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Shortness of breath,71.4,Respiratory,Moderate,CardioRespiratory,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Runny nose,19.0,Respiratory,Mild,CardioRespiratory,Mild
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Itchy skin,81.0,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Psoriasis,85.7,Skin,Moderate,Skin,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Urticaria,90.5,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Olfactory disorder,42.9,Neurological,Moderate,Neurological,Moderate
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Diarrhea,23.8,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Thrombosis,0.0,Cardiovascular,Severe,CardioRespiratory,Severe
+Bangladesh,Asia,Pfizer/BioNTech,mRNA,3.0,Other side effects,61.9,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Pain at the injection site,45.2,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Redness and inflammation,54.8,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Swelling,66.7,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Pain in injected hand,50.0,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Heaviness in injected hand,40.5,Musculoskeletal,Mild,Musculoskeletal,Mild
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Fever,45.2,General,Mild,Systemic,Mild
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Headache,64.3,Neurological,Mild,Neurological,Mild
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Myalgia,38.1,Musculoskeletal,Mild,Musculoskeletal,Mild
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Chills,31.0,General,Mild,Systemic,Mild
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Nausea,54.8,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Vomiting,31.0,Gastrointestinal,Moderate,Gastrointestinal,Moderate
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Shortness of breath,40.5,Respiratory,Moderate,CardioRespiratory,Moderate
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Runny nose,21.4,Respiratory,Mild,CardioRespiratory,Mild
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Itchy skin,90.5,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Psoriasis,83.3,Skin,Moderate,Skin,Moderate
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Urticaria,92.9,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Olfactory disorder,31.0,Neurological,Moderate,Neurological,Moderate
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Diarrhea,11.9,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Thrombosis,0.0,Cardiovascular,Severe,CardioRespiratory,Severe
+Bangladesh,Asia,Sinovac,Inactivated,3.0,Other side effects,42.9,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Moderna,mRNA,3.0,Pain at the injection site,87.5,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Moderna,mRNA,3.0,Redness and inflammation,91.7,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Moderna,mRNA,3.0,Swelling,87.5,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Moderna,mRNA,3.0,Pain in injected hand,70.8,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Moderna,mRNA,3.0,Heaviness in injected hand,75.0,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Moderna,mRNA,3.0,Fever,95.8,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Moderna,mRNA,3.0,Headache,87.5,Neurological,Moderate,Neurological,Moderate
+Bangladesh,Asia,Moderna,mRNA,3.0,Myalgia,66.7,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+Bangladesh,Asia,Moderna,mRNA,3.0,Chills,75.0,General,Moderate,Systemic,Moderate
+Bangladesh,Asia,Moderna,mRNA,3.0,Nausea,66.7,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Moderna,mRNA,3.0,Vomiting,45.8,Gastrointestinal,Moderate,Gastrointestinal,Moderate
+Bangladesh,Asia,Moderna,mRNA,3.0,Shortness of breath,62.5,Respiratory,Moderate,CardioRespiratory,Moderate
+Bangladesh,Asia,Moderna,mRNA,3.0,Runny nose,37.5,Respiratory,Mild,CardioRespiratory,Mild
+Bangladesh,Asia,Moderna,mRNA,3.0,Itchy skin,95.8,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Moderna,mRNA,3.0,Psoriasis,87.5,Skin,Moderate,Skin,Moderate
+Bangladesh,Asia,Moderna,mRNA,3.0,Urticaria,75.0,Skin,Mild,Skin,Mild
+Bangladesh,Asia,Moderna,mRNA,3.0,Olfactory disorder,45.8,Neurological,Moderate,Neurological,Moderate
+Bangladesh,Asia,Moderna,mRNA,3.0,Diarrhea,33.3,Gastrointestinal,Mild,Gastrointestinal,Mild
+Bangladesh,Asia,Moderna,mRNA,3.0,Thrombosis,0.0,Cardiovascular,Severe,CardioRespiratory,Severe
+Bangladesh,Asia,Moderna,mRNA,3.0,Other side effects,70.8,General,Moderate,Systemic,Moderate
+Japan,Asia,BNT162b1,mRNA,1.0,Pain in vaccination site,86.67,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Pain in vaccination site,82.34,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Pain in vaccination site,86.52,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Pain in vaccination site,80.57,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Vaccination site becomes red,10.35,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Vaccination site becomes red,13.78,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Vaccination site becomes red,33.99,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Vaccination site becomes red,37.65,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Swelling of vaccination site,18.78,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Swelling of vaccination site,21.34,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Swelling of vaccination site,40.37,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Swelling of vaccination site,42.02,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Vaccination site becomes hard,11.71,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Vaccination site becomes hard,11.82,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Vaccination site becomes hard,21.04,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Vaccination site becomes hard,19.73,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Itching of vaccination site,8.8,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Itching of vaccination site,11.39,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Itching of vaccination site,26.89,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Itching of vaccination site,26.05,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Vaccination site becomes hot,17.72,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Vaccination site becomes hot,17.42,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Vaccination site becomes hot,37.74,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Vaccination site becomes hot,38.03,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Movement disorder (can't raise arm),23.54,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Movement disorder (can't raise arm),19.73,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Movement disorder (can't raise arm),30.18,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Movement disorder (can't raise arm),25.53,Local reaction,Mild,Local_Injection_Site,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Internal bleeding in vaccination site,1.39,Local reaction,Moderate,Local_Injection_Site,Moderate
+Japan,Asia,BNT162b1,mRNA,2.0,Internal bleeding in vaccination site,0.78,Local reaction,Moderate,Local_Injection_Site,Moderate
+Japan,Asia,mRNA-1273,mRNA,1.0,Internal bleeding in vaccination site,0.99,Local reaction,Moderate,Local_Injection_Site,Moderate
+Japan,Asia,mRNA-1273,mRNA,2.0,Internal bleeding in vaccination site,1.2,Local reaction,Moderate,Local_Injection_Site,Moderate
+Japan,Asia,BNT162b1,mRNA,1.0,37.5 °C or higher fever,6.58,Systemic reaction,Moderate,Systemic,Moderate
+Japan,Asia,BNT162b1,mRNA,2.0,37.5 °C or higher fever,36.22,Systemic reaction,Moderate,Systemic,Moderate
+Japan,Asia,mRNA-1273,mRNA,1.0,37.5 °C or higher fever,17.75,Systemic reaction,Moderate,Systemic,Moderate
+Japan,Asia,mRNA-1273,mRNA,2.0,37.5 °C or higher fever,83.21,Systemic reaction,Moderate,Systemic,Moderate
+Japan,Asia,BNT162b1,mRNA,1.0,38 °C or higher fever,1.55,Systemic reaction,Moderate,Systemic,Moderate
+Japan,Asia,BNT162b1,mRNA,2.0,38 °C or higher fever,15.94,Systemic reaction,Moderate,Systemic,Moderate
+Japan,Asia,mRNA-1273,mRNA,1.0,38 °C or higher fever,5.85,Systemic reaction,Moderate,Systemic,Moderate
+Japan,Asia,mRNA-1273,mRNA,2.0,38 °C or higher fever,58.81,Systemic reaction,Moderate,Systemic,Moderate
+Japan,Asia,BNT162b1,mRNA,1.0,Fatigue,24.64,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Fatigue,48.83,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Fatigue,35.44,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Fatigue,70.86,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Chills (pathological),2.55,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Chills (pathological),11.47,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Chills (pathological),6.44,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Chills (pathological),37.12,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Hot flash,4.83,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Hot flash,8.89,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Hot flash,7.3,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Hot flash,15.44,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Peripheral coolness (cold hands/feet),0.56,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Peripheral coolness (cold hands/feet),1.33,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Peripheral coolness (cold hands/feet),0.72,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Peripheral coolness (cold hands/feet),4.74,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Numbness,1.65,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Numbness,1.53,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Numbness,2.76,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Numbness,2.48,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Shivering,0.2,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Shivering,1.02,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Shivering,1.12,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Shivering,4.59,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Dizzy,1.72,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Dizzy,2.98,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Dizzy,2.1,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Dizzy,5.72,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Headache,11.57,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Headache,25.29,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Headache,15.71,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Headache,43.37,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Sore throat,0.69,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Sore throat,0.74,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Sore throat,0.72,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Sore throat,1.96,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Mouth and throat discomfort,1.09,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Mouth and throat discomfort,1.25,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Mouth and throat discomfort,1.18,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Mouth and throat discomfort,2.33,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Back pain,1.22,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Back pain,4.46,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Back pain,2.96,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Back pain,9.56,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Swelling of lymph nodes,0.73,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Swelling of lymph nodes,2.51,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Swelling of lymph nodes,2.24,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Swelling of lymph nodes,1.96,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Pain of lymph nodes,1.39,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Pain of lymph nodes,4.03,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Pain of lymph nodes,3.88,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Pain of lymph nodes,5.87,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Chest pain,0.73,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Chest pain,1.1,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Chest pain,1.25,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Chest pain,1.2,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Stomach ache,0.76,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Stomach ache,1.21,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Stomach ache,0.79,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Stomach ache,1.81,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Abdominal discomfort,1.22,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Abdominal discomfort,1.41,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Abdominal discomfort,0.79,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Abdominal discomfort,2.11,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Eye pain,0.4,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Eye pain,0.55,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Eye pain,0.46,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Eye pain,1.43,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Joint pain,3.64,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Joint pain,11.55,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Joint pain,5.85,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Joint pain,23.64,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Muscle pain,9.95,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Muscle pain,12.14,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Muscle pain,13.54,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Muscle pain,19.43,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Musculoskeletal discomfort,1.55,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Musculoskeletal discomfort,3.05,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Musculoskeletal discomfort,1.84,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Musculoskeletal discomfort,3.84,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Limb pain,1.06,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Limb pain,1.92,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Limb pain,1.05,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Limb pain,3.16,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Limb discomfort,0.5,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Limb discomfort,1.17,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Limb discomfort,0.66,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Limb discomfort,1.96,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Snot,1.06,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Snot,0.98,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Snot,0.99,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Snot,1.81,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Stuffy nose,0.66,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Stuffy nose,0.55,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Stuffy nose,0.53,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Stuffy nose,1.2,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Nausea,1.65,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Nausea,2.47,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Nausea,1.97,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Nausea,4.52,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Vomiting,0.23,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Vomiting,0.43,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Vomiting,0.59,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Vomiting,1.13,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Loss of appetite,1.16,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Loss of appetite,4.5,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Loss of appetite,2.7,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Loss of appetite,14.83,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Diarrhea,1.92,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Diarrhea,2.7,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Diarrhea,2.17,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Diarrhea,3.46,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Loose stool,0.83,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Loose stool,1.61,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Loose stool,0.72,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Loose stool,1.58,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Constipation,0.23,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Constipation,0.39,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Constipation,0.33,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Constipation,0.23,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Cough,0.6,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Cough,0.43,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Cough,0.59,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Cough,1.58,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Sneeze,0.33,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Sneeze,0.35,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Sneeze,0.46,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Sneeze,0.45,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Dyspnea,0.17,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Dyspnea,0.04,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Dyspnea,0.2,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Dyspnea,0.38,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Muscle weakness,0.33,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Muscle weakness,0.67,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Muscle weakness,0.13,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Muscle weakness,1.36,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Stomatitis,0.4,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Stomatitis,0.63,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Stomatitis,0.26,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Stomatitis,0.98,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Urticaria (rash),0.36,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Urticaria (rash),0.63,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Urticaria (rash),0.33,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Urticaria (rash),0.6,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Eczema (long-term rash),0.17,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Eczema (long-term rash),0.43,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Eczema (long-term rash),0.72,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Eczema (long-term rash),0.53,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Blunt feeling,0.5,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Blunt feeling,0.51,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Blunt feeling,0.85,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Blunt feeling,1.43,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Sleepy in the daytime,5.19,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Sleepy in the daytime,8.22,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Sleepy in the daytime,4.93,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Sleepy in the daytime,9.94,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Insomnia,0.43,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Insomnia,0.82,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Insomnia,0.66,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Insomnia,1.28,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,1.0,Hyperhidrosis,0.43,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,BNT162b1,mRNA,2.0,Hyperhidrosis,0.74,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,1.0,Hyperhidrosis,0.33,Systemic reaction,Mild,Systemic,Mild
+Japan,Asia,mRNA-1273,mRNA,2.0,Hyperhidrosis,1.28,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,1.0,Pain at the injection site,79.5,Local reaction,Mild,Local_Injection_Site,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,1.0,Myalgia,68.2,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,1.0,Fever,65.8,Systemic reaction,Moderate,Systemic,Moderate
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,1.0,Headache,55.6,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,1.0,Chills,60.6,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,1.0,Nausea,21.8,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,1.0,Redness and inflammation,10.6,Local reaction,Mild,Local_Injection_Site,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,1.0,Cough,10.1,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,1.0,Shortness of breath,7.6,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,1.0,Vomiting,4.3,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,1.0,Olfactory disorder,1.8,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,1.0,Other complications,12.8,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,2.0,Pain at the injection site,12.5,Local reaction,Mild,Local_Injection_Site,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,2.0,Myalgia,16.7,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,2.0,Fever,20.8,Systemic reaction,Moderate,Systemic,Moderate
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,2.0,Headache,16.7,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,2.0,Chills,12.5,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,2.0,Nausea,0.0,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,2.0,Redness and inflammation,0.0,Local reaction,Mild,Local_Injection_Site,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,2.0,Cough,0.0,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,2.0,Shortness of breath,4.2,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,2.0,Vomiting,0.0,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,2.0,Olfactory disorder,0.0,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Oxford-AstraZeneca,Viral Vector,2.0,Other complications,4.2,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sputnik V,Viral Vector,1.0,Pain at the injection site,53.7,Local reaction,Mild,Local_Injection_Site,Mild
+Iran,Middle East,Sputnik V,Viral Vector,1.0,Myalgia,47.7,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sputnik V,Viral Vector,1.0,Fever,39.4,Systemic reaction,Moderate,Systemic,Moderate
+Iran,Middle East,Sputnik V,Viral Vector,1.0,Headache,32.6,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sputnik V,Viral Vector,1.0,Chills,31.9,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sputnik V,Viral Vector,1.0,Nausea,9.3,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sputnik V,Viral Vector,1.0,Redness and inflammation,6.3,Local reaction,Mild,Local_Injection_Site,Mild
+Iran,Middle East,Sputnik V,Viral Vector,1.0,Cough,2.5,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sputnik V,Viral Vector,1.0,Shortness of breath,3.4,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sputnik V,Viral Vector,1.0,Vomiting,1.8,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sputnik V,Viral Vector,1.0,Olfactory disorder,1.2,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sputnik V,Viral Vector,1.0,Other complications,9.6,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sputnik V,Viral Vector,2.0,Pain at the injection site,42.2,Local reaction,Mild,Local_Injection_Site,Mild
+Iran,Middle East,Sputnik V,Viral Vector,2.0,Myalgia,42.4,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sputnik V,Viral Vector,2.0,Fever,30.3,Systemic reaction,Moderate,Systemic,Moderate
+Iran,Middle East,Sputnik V,Viral Vector,2.0,Headache,26.0,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sputnik V,Viral Vector,2.0,Chills,29.0,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sputnik V,Viral Vector,2.0,Nausea,8.7,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sputnik V,Viral Vector,2.0,Redness and inflammation,4.5,Local reaction,Mild,Local_Injection_Site,Mild
+Iran,Middle East,Sputnik V,Viral Vector,2.0,Cough,4.5,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sputnik V,Viral Vector,2.0,Shortness of breath,2.8,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sputnik V,Viral Vector,2.0,Vomiting,1.7,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sputnik V,Viral Vector,2.0,Olfactory disorder,0.4,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sputnik V,Viral Vector,2.0,Other complications,4.8,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Covaxin,Inactivated,1.0,Pain at the injection site,58.2,Local reaction,Mild,Local_Injection_Site,Mild
+Iran,Middle East,Covaxin,Inactivated,1.0,Myalgia,44.8,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Covaxin,Inactivated,1.0,Fever,21.6,Systemic reaction,Moderate,Systemic,Moderate
+Iran,Middle East,Covaxin,Inactivated,1.0,Headache,27.6,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Covaxin,Inactivated,1.0,Chills,15.7,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Covaxin,Inactivated,1.0,Nausea,9.0,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Covaxin,Inactivated,1.0,Redness and inflammation,4.5,Local reaction,Mild,Local_Injection_Site,Mild
+Iran,Middle East,Covaxin,Inactivated,1.0,Cough,3.0,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Covaxin,Inactivated,1.0,Shortness of breath,3.7,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Covaxin,Inactivated,1.0,Vomiting,1.5,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Covaxin,Inactivated,1.0,Olfactory disorder,1.5,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Covaxin,Inactivated,1.0,Other complications,9.7,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Covaxin,Inactivated,2.0,Pain at the injection site,57.7,Local reaction,Mild,Local_Injection_Site,Mild
+Iran,Middle East,Covaxin,Inactivated,2.0,Myalgia,45.4,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Covaxin,Inactivated,2.0,Fever,16.5,Systemic reaction,Moderate,Systemic,Moderate
+Iran,Middle East,Covaxin,Inactivated,2.0,Headache,30.9,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Covaxin,Inactivated,2.0,Chills,8.2,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Covaxin,Inactivated,2.0,Nausea,9.3,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Covaxin,Inactivated,2.0,Redness and inflammation,5.2,Local reaction,Mild,Local_Injection_Site,Mild
+Iran,Middle East,Covaxin,Inactivated,2.0,Cough,6.2,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Covaxin,Inactivated,2.0,Shortness of breath,5.2,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Covaxin,Inactivated,2.0,Vomiting,3.1,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Covaxin,Inactivated,2.0,Olfactory disorder,1.0,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Covaxin,Inactivated,2.0,Other complications,5.2,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sinopharm,Inactivated,1.0,Pain at the injection site,42.5,Local reaction,Mild,Local_Injection_Site,Mild
+Iran,Middle East,Sinopharm,Inactivated,1.0,Myalgia,26.1,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sinopharm,Inactivated,1.0,Fever,10.1,Systemic reaction,Moderate,Systemic,Moderate
+Iran,Middle East,Sinopharm,Inactivated,1.0,Headache,16.9,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sinopharm,Inactivated,1.0,Chills,4.8,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sinopharm,Inactivated,1.0,Nausea,3.9,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sinopharm,Inactivated,1.0,Redness and inflammation,1.9,Local reaction,Mild,Local_Injection_Site,Mild
+Iran,Middle East,Sinopharm,Inactivated,1.0,Cough,4.8,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sinopharm,Inactivated,1.0,Shortness of breath,1.4,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sinopharm,Inactivated,1.0,Vomiting,0.0,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sinopharm,Inactivated,1.0,Olfactory disorder,0.5,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sinopharm,Inactivated,1.0,Other complications,6.3,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sinopharm,Inactivated,2.0,Pain at the injection site,25.0,Local reaction,Mild,Local_Injection_Site,Mild
+Iran,Middle East,Sinopharm,Inactivated,2.0,Myalgia,12.5,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sinopharm,Inactivated,2.0,Fever,2.5,Systemic reaction,Moderate,Systemic,Moderate
+Iran,Middle East,Sinopharm,Inactivated,2.0,Headache,5.0,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sinopharm,Inactivated,2.0,Chills,0.0,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sinopharm,Inactivated,2.0,Nausea,2.5,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sinopharm,Inactivated,2.0,Redness and inflammation,0.0,Local reaction,Mild,Local_Injection_Site,Mild
+Iran,Middle East,Sinopharm,Inactivated,2.0,Cough,0.0,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sinopharm,Inactivated,2.0,Shortness of breath,2.5,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sinopharm,Inactivated,2.0,Vomiting,0.0,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sinopharm,Inactivated,2.0,Olfactory disorder,0.0,Systemic reaction,Mild,Systemic,Mild
+Iran,Middle East,Sinopharm,Inactivated,2.0,Other complications,0.0,Systemic reaction,Mild,Systemic,Mild
+China,Asia,BNT162b1,mRNA,1.0,Pain in vaccination site,10.0,Local reaction,Mild,Local_Injection_Site,Mild
+China,Asia,BNT162b1,mRNA,2.0,Pain in vaccination site,9.0,Local reaction,Mild,Local_Injection_Site,Mild
+China,Asia,mRNA-1273,mRNA,1.0,Pain in vaccination site,9.0,Local reaction,Mild,Local_Injection_Site,Mild
+China,Asia,mRNA-1273,mRNA,2.0,Pain in vaccination site,9.0,Local reaction,Mild,Local_Injection_Site,Mild
+China,Asia,BNT162b1,mRNA,1.0,Swelling of lymph nodes,12.0,Systemic reaction,Mild,Systemic,Mild
+China,Asia,BNT162b1,mRNA,1.0,37.5 °C or higher fever,15.0,Systemic reaction,Moderate,Systemic,Moderate
+China,Asia,BNT162b1,mRNA,2.0,37.5 °C or higher fever,15.0,Systemic reaction,Moderate,Systemic,Moderate
+China,Asia,mRNA-1273,mRNA,1.0,37.5 °C or higher fever,10.0,Systemic reaction,Moderate,Systemic,Moderate
+China,Asia,mRNA-1273,mRNA,2.0,37.5 °C or higher fever,10.0,Systemic reaction,Moderate,Systemic,Moderate
+China,Asia,BNT162b1,mRNA,1.0,Muscle pain,7.0,Systemic reaction,Mild,Systemic,Mild
+China,Asia,BNT162b1,mRNA,2.0,Muscle pain,14.0,Systemic reaction,Mild,Systemic,Mild
+China,Asia,BNT162b1,mRNA,2.0,Limb pain,7.0,Systemic reaction,Mild,Systemic,Mild
+China,Asia,BNT162b1,mRNA,1.0,Sneeze,8.0,Systemic reaction,Mild,Systemic,Mild
+China,Asia,BNT162b1,mRNA,2.0,Sneeze,11.0,Systemic reaction,Mild,Systemic,Mild
+China,Asia,mRNA-1273,mRNA,1.0,Sneeze,9.0,Systemic reaction,Mild,Systemic,Mild
+China,Asia,mRNA-1273,mRNA,2.0,Sneeze,9.0,Systemic reaction,Mild,Systemic,Mild
+China,Asia,BNT162b1,mRNA,1.0,Muscle weakness,10.0,Systemic reaction,Mild,Systemic,Mild
+China,Asia,BNT162b1,mRNA,2.0,Muscle weakness,8.0,Systemic reaction,Mild,Systemic,Mild
+China,Asia,mRNA-1273,mRNA,1.0,Muscle weakness,12.0,Systemic reaction,Mild,Systemic,Mild
+China,Asia,mRNA-1273,mRNA,2.0,Muscle weakness,11.0,Systemic reaction,Mild,Systemic,Mild
+China,Asia,BNT162b1,mRNA,2.0,Sleepy in the daytime,12.0,Systemic reaction,Mild,Systemic,Mild
+China,Asia,BNT162b1,mRNA,1.0,Chills (pathological),15.0,Systemic reaction,Mild,Systemic,Mild
+China,Asia,BNT162b1,mRNA,2.0,Chills (pathological),12.0,Systemic reaction,Mild,Systemic,Mild
+China,Asia,mRNA-1273,mRNA,1.0,Chills (pathological),10.0,Systemic reaction,Mild,Systemic,Mild
+China,Asia,mRNA-1273,mRNA,2.0,Chills (pathological),10.0,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Local adverse events,57.69,Local reaction,Mild,Local_Injection_Site,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Local adverse events,46.6,Local reaction,Mild,Local_Injection_Site,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Local adverse events,45.7,Local reaction,Mild,Local_Injection_Site,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Fever /chills,33.4,Systemic reaction,Moderate,Systemic,Moderate
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Fever /chills,30.3,Systemic reaction,Moderate,Systemic,Moderate
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Fever /chills,32.4,Systemic reaction,Moderate,Systemic,Moderate
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Nausea/vomiting,5.3,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Nausea/vomiting,5.1,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Nausea/vomiting,7.4,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Body aches,34.1,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Body aches,29.2,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Body aches,27.4,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Bone pain and myalgia,22.8,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Bone pain and myalgia,23.5,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Bone pain and myalgia,23.4,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Fatigue,37.6,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Fatigue,31.8,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Fatigue,30.0,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Headache,24.3,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Headache,19.5,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Headache,17.4,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Running nose,3.8,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Running nose,2.6,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Running nose,2.0,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Water retention,0.3,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Water retention,2.6,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Water retention,0.3,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Menstrual changes,7.7,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Menstrual changes,6.2,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Menstrual changes,3.1,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Chest pain,2.9,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Chest pain,2.3,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Chest pain,2.5,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Breathing difficulties,3.7,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Breathing difficulties,2.6,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Breathing difficulties,2.5,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Stomach pain (persistence),1.9,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Stomach pain (persistence),1.6,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Stomach pain (persistence),2.5,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Visual disturbance,1.2,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Visual disturbance,1.4,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Visual disturbance,1.7,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Neuro-psychiatric disturbance,1.5,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Neuro-psychiatric disturbance,1.8,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Neuro-psychiatric disturbance,0.0,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Blood pressure disturbance,1.0,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Blood pressure disturbance,0.9,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Blood pressure disturbance,1.1,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Blood sugar disturbance,0.3,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Blood sugar disturbance,0.15,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Blood sugar disturbance,0.0,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Liver function disturbance,0.0,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Liver function disturbance,0.22,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Liver function disturbance,0.9,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Kidney function disturbance,0.1,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Kidney function disturbance,0.7,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Kidney function disturbance,0.3,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Pregnancy changes,0.0,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Pregnancy changes,0.1,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Pregnancy changes,0.0,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Lactating changes,0.3,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Lactating changes,0.15,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Lactating changes,0.0,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Lymphadenopathy,1.08,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Lymphadenopathy,0.4,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Hair falls /whitening,2.8,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Hair falls /whitening,2.9,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Hair falls /whitening,0.0,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Skin disorders,0.7,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Skin disorders,1.05,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Skin disorders,1.4,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Loss of taste and/or smell,2.0,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Loss of taste and/or smell,0.7,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Loss of taste and/or smell,0.6,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Auditory changes,0.7,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Auditory changes,0.15,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Auditory changes,0.3,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Sleep disturbance,4.3,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Sleep disturbance,3.7,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Sleep disturbance,0.0,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Others,1.8,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Others,2.5,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Others,5.1,Systemic reaction,Mild,Systemic,Mild
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Thrombosis,0.3,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Thrombosis,0.4,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Thrombosis,0.0,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Convulsions,0.3,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Convulsions,0.4,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Convulsions,1.4,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Thrombocytopenia,0.3,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Thrombocytopenia,0.5,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Thrombocytopenia,0.0,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Cardiac side effects,1.1,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Cardiac side effects,0.22,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Cardiac side effects,0.85,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Auto-immune diseases,0.7,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Auto-immune diseases,1.35,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Auto-immune diseases,0.0,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Gillian-Barrie syndrome,0.07,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Gillian-Barrie syndrome,0.0,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Gillian-Barrie syndrome,0.0,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,1.0,Hypersensitivity,1.7,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,2.0,Hypersensitivity,1.3,Systemic reaction,Severe,Systemic,Severe
+Arab,Middle East,AstraZeneca,Viral Vector,3.0,Hypersensitivity,1.4,Systemic reaction,Severe,Systemic,Severe
+Poland,Europe,Pfizer–BioNTech,mRNA,1.0,"Pain at injection site, arm, hand pain",20.0,Local reaction,Mild,Local_Injection_Site,Mild
+Poland,Europe,Pfizer–BioNTech,mRNA,1.0,Increased temperature,15.0,Systemic reaction,Moderate,Systemic,Moderate
+Poland,Europe,Pfizer–BioNTech,mRNA,1.0,"Muscle aches, joint aches",12.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Pfizer–BioNTech,mRNA,1.0,"Weakness, fatigue",10.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Pfizer–BioNTech,mRNA,1.0,Headache,8.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Pfizer–BioNTech,mRNA,1.0,"Feeling unwell, faintness, disorientation",7.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Pfizer–BioNTech,mRNA,1.0,Shivering,6.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Pfizer–BioNTech,mRNA,1.0,"Redness at injection site, bruising, swelling",5.0,Local reaction,Mild,Local_Injection_Site,Mild
+Poland,Europe,Pfizer–BioNTech,mRNA,1.0,Dizziness,4.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Pfizer–BioNTech,mRNA,1.0,Symptoms of colds and flu,3.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Pfizer–BioNTech,mRNA,1.0,"Problems with the digestive system – nausea, vomiting, diarrhea",2.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Pfizer–BioNTech,mRNA,1.0,"Cardiovascular problems – high blood pressure, abnormal heart rhythm",1.0,Systemic reaction,Severe,Systemic,Severe
+Poland,Europe,Pfizer–BioNTech,mRNA,1.0,Enlarged lymph nodes,1.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Pfizer–BioNTech,mRNA,1.0,"Other neurological problems: seizures, fainting, loss of consciousness",1.0,Systemic reaction,Severe,Systemic,Severe
+Poland,Europe,Pfizer–BioNTech,mRNA,1.0,Shortness of breath,1.0,Systemic reaction,Severe,Systemic,Severe
+Poland,Europe,Pfizer–BioNTech,mRNA,1.0,Temperature drop,1.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Pfizer–BioNTech,mRNA,1.0,Sleeping problems,1.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Pfizer–BioNTech,mRNA,1.0,Rash,1.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Pfizer–BioNTech,mRNA,1.0,Other answers,1.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Moderna,mRNA,1.0,"Pain at injection site, arm, hand pain",18.0,Local reaction,Mild,Local_Injection_Site,Mild
+Poland,Europe,Moderna,mRNA,1.0,Increased temperature,14.0,Systemic reaction,Moderate,Systemic,Moderate
+Poland,Europe,Moderna,mRNA,1.0,"Muscle aches, joint aches",11.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Moderna,mRNA,1.0,"Weakness, fatigue",9.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Moderna,mRNA,1.0,Headache,7.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Moderna,mRNA,1.0,"Feeling unwell, faintness, disorientation",6.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Moderna,mRNA,1.0,Shivering,5.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Moderna,mRNA,1.0,"Redness at injection site, bruising, swelling",4.0,Local reaction,Mild,Local_Injection_Site,Mild
+Poland,Europe,Moderna,mRNA,1.0,Dizziness,3.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Moderna,mRNA,1.0,Symptoms of colds and flu,2.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Moderna,mRNA,1.0,"Problems with the digestive system – nausea, vomiting, diarrhea",1.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Moderna,mRNA,1.0,"Cardiovascular problems – high blood pressure, abnormal heart rhythm",1.0,Systemic reaction,Severe,Systemic,Severe
+Poland,Europe,Moderna,mRNA,1.0,Enlarged lymph nodes,1.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Moderna,mRNA,1.0,"Other neurological problems: seizures, fainting, loss of consciousness",1.0,Systemic reaction,Severe,Systemic,Severe
+Poland,Europe,Moderna,mRNA,1.0,Shortness of breath,1.0,Systemic reaction,Severe,Systemic,Severe
+Poland,Europe,Moderna,mRNA,1.0,Temperature drop,1.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Moderna,mRNA,1.0,Sleeping problems,1.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Moderna,mRNA,1.0,Rash,1.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,Moderna,mRNA,1.0,Other answers,1.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,AstraZeneca,Viral Vector,1.0,"Pain at injection site, arm, hand pain",22.0,Local reaction,Mild,Local_Injection_Site,Mild
+Poland,Europe,AstraZeneca,Viral Vector,1.0,Increased temperature,17.0,Systemic reaction,Moderate,Systemic,Moderate
+Poland,Europe,AstraZeneca,Viral Vector,1.0,"Muscle aches, joint aches",13.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,AstraZeneca,Viral Vector,1.0,"Weakness, fatigue",11.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,AstraZeneca,Viral Vector,1.0,Headache,9.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,AstraZeneca,Viral Vector,1.0,"Feeling unwell, faintness, disorientation",8.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,AstraZeneca,Viral Vector,1.0,Shivering,7.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,AstraZeneca,Viral Vector,1.0,"Redness at injection site, bruising, swelling",6.0,Local reaction,Mild,Local_Injection_Site,Mild
+Poland,Europe,AstraZeneca,Viral Vector,1.0,Dizziness,5.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,AstraZeneca,Viral Vector,1.0,Symptoms of colds and flu,4.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,AstraZeneca,Viral Vector,1.0,"Problems with the digestive system – nausea, vomiting, diarrhea",3.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,AstraZeneca,Viral Vector,1.0,"Cardiovascular problems – high blood pressure, abnormal heart rhythm",2.0,Systemic reaction,Severe,Systemic,Severe
+Poland,Europe,AstraZeneca,Viral Vector,1.0,Enlarged lymph nodes,2.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,AstraZeneca,Viral Vector,1.0,"Other neurological problems: seizures, fainting, loss of consciousness",2.0,Systemic reaction,Severe,Systemic,Severe
+Poland,Europe,AstraZeneca,Viral Vector,1.0,Shortness of breath,2.0,Systemic reaction,Severe,Systemic,Severe
+Poland,Europe,AstraZeneca,Viral Vector,1.0,Temperature drop,2.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,AstraZeneca,Viral Vector,1.0,Sleeping problems,2.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,AstraZeneca,Viral Vector,1.0,Rash,2.0,Systemic reaction,Mild,Systemic,Mild
+Poland,Europe,AstraZeneca,Viral Vector,1.0,Other answers,2.0,Systemic reaction,Mild,Systemic,Mild
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Any adverse event (AE),83.3,General,Mild-Moderate,Systemic,Moderate
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Pain at injection site,69.5,Local (Musculoskeletal/Skin),Mild,Local_Injection_Site,Mild
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Erythema,10.2,Local (Skin),Mild,Local_Injection_Site,Mild
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Pruritus,4.7,Local (Skin),Mild,Local_Injection_Site,Mild
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Swelling,14.2,Local (Skin/Soft Tissue),Mild,Local_Injection_Site,Mild
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Rash,2.0,Local (Skin),Mild,Local_Injection_Site,Mild
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Discharge,0.7,Local (Skin),Mild,Local_Injection_Site,Mild
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Enlarged lymph node,3.4,Local (Lymphatic),Mild-Moderate,Rare_Systems,Moderate
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Headache,55.9,Systemic (Neurological),Mild-Moderate,Neurological,Moderate
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Chills,43.7,Systemic (General),Mild-Moderate,Systemic,Moderate
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Fever,43.2,Systemic (General),Moderate,Systemic,Moderate
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Fatigue,52.3,Systemic (General),Mild-Moderate,Systemic,Moderate
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Arthralgia (Joint pain),39.6,Systemic (Musculoskeletal),Mild-Moderate,Musculoskeletal,Moderate
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Myalgia (Muscle pain),38.2,Systemic (Musculoskeletal),Mild-Moderate,Musculoskeletal,Moderate
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Dizziness,26.2,Systemic (Neurological),Mild,Neurological,Mild
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Nausea,8.4,Systemic (Gastrointestinal),Mild-Moderate,Gastrointestinal,Moderate
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Vomiting,2.3,Systemic (Gastrointestinal),Moderate-Severe,Gastrointestinal,Severe
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Diarrhea,2.0,Systemic (Gastrointestinal),Mild-Moderate,Gastrointestinal,Moderate
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Shortness of breath,1.1,Systemic (Respiratory),Moderate-Severe,CardioRespiratory,Severe
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Chest pain,3.2,Systemic (Cardiovascular),Moderate,CardioRespiratory,Moderate
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Transient arm weakness,0.23,Systemic (Neurological),Mild,Neurological,Mild
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Eye swelling,0.9,Systemic (Ophthalmic),Mild-Moderate,Rare_Systems,Moderate
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Facial swelling,0.9,Systemic (Skin/Soft Tissue),Moderate,Skin,Moderate
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Pharyngeal swelling,0.7,Systemic (Respiratory),Moderate-Severe,CardioRespiratory,Severe
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Lip swelling,0.23,Systemic (Skin/Soft Tissue),Moderate,Skin,Moderate
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Sleep disturbance,0.23,Systemic (Neurological),Mild,Neurological,Mild
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Body itching,0.23,Systemic (Skin),Mild,Skin,Mild
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Body rash,0.23,Systemic (Skin),Mild,Skin,Mild
+Ethiopia,Africa,Janssen (Ad26.COV2.S),Viral Vector,1.0,Anaphylactic reaction,0.45,Systemic (Immunological),Severe,Rare_Systems,Severe
+Saudi Arabia,Middle East,Pfizer-BioNTech (BNT162b2),mRNA,1.0,Any systemic adverse event,46.5,Systemic (General),Mild-Moderate,Systemic,Moderate
+Saudi Arabia,Middle East,Oxford-AstraZeneca (ChAdOx1),Viral Vector,1.0,Any systemic adverse event,58.8,Systemic (General),Mild-Moderate,Systemic,Moderate
+Saudi Arabia,Middle East,Pfizer-BioNTech (BNT162b2),mRNA,1.0,Local adverse events,23.5,Local (Musculoskeletal/Skin),Mild,Local_Injection_Site,Mild
+Saudi Arabia,Middle East,Oxford-AstraZeneca (ChAdOx1),Viral Vector,1.0,Local adverse events,15.8,Local (Musculoskeletal/Skin),Mild,Local_Injection_Site,Mild
+Saudi Arabia,Middle East,Pfizer-BioNTech (BNT162b2),mRNA,1.0,Fever,17.4,Systemic (General),Moderate,Systemic,Moderate
+Saudi Arabia,Middle East,Oxford-AstraZeneca (ChAdOx1),Viral Vector,1.0,Fever,43.4,Systemic (General),Moderate,Systemic,Moderate
+Saudi Arabia,Middle East,Pfizer-BioNTech (BNT162b2),mRNA,1.0,General fatigue,23.0,Systemic (General),Mild-Moderate,Systemic,Moderate
+Saudi Arabia,Middle East,Oxford-AstraZeneca (ChAdOx1),Viral Vector,1.0,General fatigue,36.8,Systemic (General),Mild-Moderate,Systemic,Moderate
+Saudi Arabia,Middle East,Pfizer-BioNTech (BNT162b2),mRNA,1.0,Muscle ache,22.6,Systemic (Musculoskeletal),Mild-Moderate,Musculoskeletal,Moderate
+Saudi Arabia,Middle East,Oxford-AstraZeneca (ChAdOx1),Viral Vector,1.0,Muscle ache,28.9,Systemic (Musculoskeletal),Mild-Moderate,Musculoskeletal,Moderate
+Saudi Arabia,Middle East,Pfizer-BioNTech (BNT162b2),mRNA,1.0,Headache,15.7,Systemic (Neurological),Mild-Moderate,Neurological,Moderate
+Saudi Arabia,Middle East,Oxford-AstraZeneca (ChAdOx1),Viral Vector,1.0,Headache,27.2,Systemic (Neurological),Mild-Moderate,Neurological,Moderate
+Saudi Arabia,Middle East,Pfizer-BioNTech (BNT162b2),mRNA,1.0,Joint pain,6.1,Systemic (Musculoskeletal),Mild-Moderate,Musculoskeletal,Moderate
+Saudi Arabia,Middle East,Oxford-AstraZeneca (ChAdOx1),Viral Vector,1.0,Joint pain,18.9,Systemic (Musculoskeletal),Mild-Moderate,Musculoskeletal,Moderate
+Saudi Arabia,Middle East,Pfizer-BioNTech (BNT162b2),mRNA,1.0,Vomiting,0.4,Systemic (Gastrointestinal),Moderate-Severe,Gastrointestinal,Severe
+Saudi Arabia,Middle East,Oxford-AstraZeneca (ChAdOx1),Viral Vector,1.0,Vomiting,3.1,Systemic (Gastrointestinal),Moderate-Severe,Gastrointestinal,Severe
+Saudi Arabia,Middle East,Pfizer-BioNTech (BNT162b2),mRNA,1.0,Diarrhea,0.9,Systemic (Gastrointestinal),Mild-Moderate,Gastrointestinal,Moderate
+Saudi Arabia,Middle East,Oxford-AstraZeneca (ChAdOx1),Viral Vector,1.0,Diarrhea,3.9,Systemic (Gastrointestinal),Mild-Moderate,Gastrointestinal,Moderate
+Saudi Arabia,Middle East,Pfizer-BioNTech (BNT162b2),mRNA,2.0,Any systemic adverse event,37.0,Systemic (General),Mild-Moderate,Systemic,Moderate
+Saudi Arabia,Middle East,Oxford-AstraZeneca (ChAdOx1),Viral Vector,2.0,Any systemic adverse event,32.4,Systemic (General),Mild-Moderate,Systemic,Moderate
+Saudi Arabia,Middle East,Pfizer-BioNTech (BNT162b2),mRNA,2.0,Local adverse events,26.0,Local (Musculoskeletal/Skin),Mild,Local_Injection_Site,Mild
+Saudi Arabia,Middle East,Oxford-AstraZeneca (ChAdOx1),Viral Vector,2.0,Local adverse events,4.4,Local (Musculoskeletal/Skin),Mild,Local_Injection_Site,Mild
+Saudi Arabia,Middle East,Pfizer-BioNTech (BNT162b2),mRNA,2.0,Fever,19.6,Systemic (General),Moderate,Systemic,Moderate
+Saudi Arabia,Middle East,Oxford-AstraZeneca (ChAdOx1),Viral Vector,2.0,Fever,12.4,Systemic (General),Moderate,Systemic,Moderate
+Saudi Arabia,Middle East,Pfizer-BioNTech (BNT162b2),mRNA,2.0,General fatigue,23.2,Systemic (General),Mild-Moderate,Systemic,Moderate
+Saudi Arabia,Middle East,Oxford-AstraZeneca (ChAdOx1),Viral Vector,2.0,General fatigue,14.4,Systemic (General),Mild-Moderate,Systemic,Moderate
+Saudi Arabia,Middle East,Pfizer-BioNTech (BNT162b2),mRNA,2.0,Muscle ache,18.8,Systemic (Musculoskeletal),Mild-Moderate,Musculoskeletal,Moderate
+Saudi Arabia,Middle East,Oxford-AstraZeneca (ChAdOx1),Viral Vector,2.0,Muscle ache,12.4,Systemic (Musculoskeletal),Mild-Moderate,Musculoskeletal,Moderate
+Saudi Arabia,Middle East,Pfizer-BioNTech (BNT162b2),mRNA,2.0,Headache,14.8,Systemic (Neurological),Mild-Moderate,Neurological,Moderate
+Saudi Arabia,Middle East,Oxford-AstraZeneca (ChAdOx1),Viral Vector,2.0,Headache,8.0,Systemic (Neurological),Mild-Moderate,Neurological,Moderate
+Saudi Arabia,Middle East,Pfizer-BioNTech (BNT162b2),mRNA,2.0,Joint pain,10.0,Systemic (Musculoskeletal),Mild-Moderate,Musculoskeletal,Moderate
+Saudi Arabia,Middle East,Oxford-AstraZeneca (ChAdOx1),Viral Vector,2.0,Joint pain,5.6,Systemic (Musculoskeletal),Mild-Moderate,Musculoskeletal,Moderate
+Saudi Arabia,Middle East,Pfizer-BioNTech (BNT162b2),mRNA,2.0,Vomiting,0.8,Systemic (Gastrointestinal),Moderate-Severe,Gastrointestinal,Severe
+Saudi Arabia,Middle East,Oxford-AstraZeneca (ChAdOx1),Viral Vector,2.0,Vomiting,0.4,Systemic (Gastrointestinal),Moderate-Severe,Gastrointestinal,Severe
+Saudi Arabia,Middle East,Pfizer-BioNTech (BNT162b2),mRNA,2.0,Diarrhea,1.6,Systemic (Gastrointestinal),Mild-Moderate,Gastrointestinal,Moderate
+Saudi Arabia,Middle East,Oxford-AstraZeneca (ChAdOx1),Viral Vector,2.0,Diarrhea,1.6,Systemic (Gastrointestinal),Mild-Moderate,Gastrointestinal,Moderate
+Spain,Europe,BioNTech-Pfizer (Comirnaty),mRNA,3.0,Headache,28.7,Nervous System,Mild-Moderate,Neurological,Moderate
+Spain,Europe,BioNTech-Pfizer (Comirnaty),mRNA,3.0,Myalgia,18.4,Musculoskeletal,Mild-Moderate,Musculoskeletal,Moderate
+Spain,Europe,BioNTech-Pfizer (Comirnaty),mRNA,3.0,Pain at injection site,13.2,Local Reaction,Mild,Local_Injection_Site,Mild
+Spain,Europe,BioNTech-Pfizer (Comirnaty),mRNA,3.0,Fatigue,10.8,Systemic,Mild-Moderate,Systemic,Moderate
+Spain,Europe,BioNTech-Pfizer (Comirnaty),mRNA,3.0,Lymphadenopathy,6.6,Immune/Lymphatic,Moderate,Rare_Systems,Moderate
+Spain,Europe,BioNTech-Pfizer (Comirnaty),mRNA,3.0,Nausea,5.5,Gastrointestinal,Mild-Moderate,Gastrointestinal,Moderate
+Spain,Europe,BioNTech-Pfizer (Comirnaty),mRNA,3.0,Chills,4.9,Systemic,Mild-Moderate,Systemic,Moderate
+Denmark,Europe,mRNA BNT162b2 (Pfizer),mRNA,2.0,Fever or chills,4.4,Systemic,Mild-Moderate,Systemic,Moderate
+Denmark,Europe,mRNA BNT162b2 (Pfizer),mRNA,2.0,Muscle/joint pain,7.0,Musculoskeletal,Mild-Moderate,Musculoskeletal,Moderate
+Denmark,Europe,mRNA-1273 (Moderna),mRNA,2.0,Fever or chills,4.4,Systemic,Mild-Moderate,Systemic,Moderate
+Denmark,Europe,mRNA-1273 (Moderna),mRNA,2.0,Muscle/joint pain,7.0,Musculoskeletal,Mild-Moderate,Musculoskeletal,Moderate
+Denmark,Europe,ChAdOx1 (AstraZeneca),Viral Vector,1.0,Fever or chills,4.4,Systemic,Mild-Moderate,Systemic,Moderate
+Denmark,Europe,ChAdOx1 (AstraZeneca),Viral Vector,1.0,Muscle/joint pain,7.0,Musculoskeletal,Mild-Moderate,Musculoskeletal,Moderate
+Denmark,Europe,Ad26.COV2.S (Janssen),Viral Vector,1.0,Fever or chills,4.4,Systemic,Mild-Moderate,Systemic,Moderate
+Denmark,Europe,Ad26.COV2.S (Janssen),Viral Vector,1.0,Muscle/joint pain,7.0,Musculoskeletal,Mild-Moderate,Musculoskeletal,Moderate
+Denmark,Europe,Mixed mRNA vaccines,mRNA,2.0,Fever or chills,4.4,Systemic,Mild-Moderate,Systemic,Moderate
+Denmark,Europe,Mixed mRNA vaccines,mRNA,2.0,Muscle/joint pain,7.0,Musculoskeletal,Mild-Moderate,Musculoskeletal,Moderate
+Canada,North America,AstraZeneca Vaxzevria,Viral Vector,1.0,Abdominal pain,5.97,Gastrointestinal,Mild-Moderate,Gastrointestinal,Moderate
+Canada,North America,AstraZeneca Vaxzevria,Viral Vector,1.0,Arthralgia (joint pain),11.49,Musculoskeletal,Mild-Moderate,Musculoskeletal,Moderate
+Canada,North America,AstraZeneca Vaxzevria,Viral Vector,1.0,Asthenia (weakness),7.5,Systemic,Mild-Moderate,Systemic,Moderate
+Canada,North America,AstraZeneca Vaxzevria,Viral Vector,1.0,Chest pain,8.64,Cardiovascular,Moderate,CardioRespiratory,Moderate
+Canada,North America,AstraZeneca Vaxzevria,Viral Vector,1.0,Chills,18.71,Systemic,Mild-Moderate,Systemic,Moderate
+Canada,North America,AstraZeneca Vaxzevria,Viral Vector,1.0,Headache,43.1,Neurological,Mild-Moderate,Neurological,Moderate
+Canada,North America,AstraZeneca Vaxzevria,Viral Vector,1.0,Fever ≥38°C,26.21,Systemic,Moderate,Systemic,Moderate
+Canada,North America,AstraZeneca Vaxzevria,Viral Vector,2.0,Abdominal pain,5.97,Gastrointestinal,Mild-Moderate,Gastrointestinal,Moderate
+Canada,North America,AstraZeneca Vaxzevria,Viral Vector,2.0,Arthralgia (joint pain),11.49,Musculoskeletal,Mild-Moderate,Musculoskeletal,Moderate
+Canada,North America,AstraZeneca Vaxzevria,Viral Vector,2.0,Asthenia (weakness),7.5,Systemic,Mild-Moderate,Systemic,Moderate
+Canada,North America,Moderna Spikevax,mRNA,1.0,Abdominal pain,1.34,Gastrointestinal,Mild-Moderate,Gastrointestinal,Moderate
+Canada,North America,Moderna Spikevax,mRNA,1.0,Arthralgia (joint pain),3.27,Musculoskeletal,Mild-Moderate,Musculoskeletal,Moderate
+Canada,North America,Moderna Spikevax,mRNA,1.0,Asthenia (weakness),2.35,Systemic,Mild-Moderate,Systemic,Moderate
+Canada,North America,Moderna Spikevax,mRNA,1.0,Chest pain,6.58,Cardiovascular,Moderate,CardioRespiratory,Moderate
+Canada,North America,Moderna Spikevax,mRNA,1.0,Chills,3.26,Systemic,Mild-Moderate,Systemic,Moderate
+USA,North America,mRNA (Pfizer/Moderna),mRNA,1.0,Headache,9.07,Nervous System,Mild-Moderate,Neurological,Moderate
+USA,North America,mRNA (Pfizer/Moderna),mRNA,2.0,Fatigue,6.22,Systemic,Mild-Moderate,Systemic,Moderate
+USA,North America,mRNA (Pfizer/Moderna),mRNA,3.0,Dyspnea,9.5,Respiratory,Severe,CardioRespiratory,Severe
+USA,North America,mRNA (Pfizer/Moderna),mRNA,1.0,Anaphylaxis,0.32,Immune/Allergic,Life-threatening,Rare_Systems,Severe
+USA,North America,mRNA (Pfizer/Moderna),mRNA,2.0,Pain at injection site,7.49,Musculoskeletal,Mild,Musculoskeletal,Mild
+USA,North America,mRNA (Pfizer/Moderna),mRNA,3.0,Fever (Pyrexia),6.72,Systemic,Moderate,Systemic,Moderate
+USA,North America,mRNA (Pfizer/Moderna),mRNA,1.0,Chills,23.73,Systemic,Mild-Moderate,Systemic,Moderate
+USA,North America,mRNA (Pfizer/Moderna),mRNA,2.0,Nausea,15.05,Gastrointestinal,Moderate,Gastrointestinal,Moderate
+USA,North America,mRNA (Pfizer/Moderna),mRNA,3.0,Rash,4.63,Dermatological,Mild,Skin,Mild
+USA,North America,mRNA (Pfizer/Moderna),mRNA,1.0,Cardiac Arrest,0.35,Cardiovascular,Fatal,CardioRespiratory,Severe
+USA,North America,mRNA (Pfizer/Moderna),mRNA,2.0,Myalgia,3.65,Musculoskeletal,Moderate,Musculoskeletal,Moderate
+USA,North America,mRNA (Pfizer/Moderna),mRNA,3.0,Dizziness,5.49,Nervous System,Mild,Neurological,Mild

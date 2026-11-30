@@ -1,0 +1,7 @@
+variable,categories_in_real,categories_in_synthetic,chi2,dof,p_asymptotic,p_permutation
+severity_standardized,2,2.0,0.001,1.0,0.9817,1.0
+vaccine_platform,2,2.0,0.003,1.0,0.9575,1.0
+dose_number,2,2.0,0.016,1.0,0.8999,1.0
+region,3,3.0,0.021,2.0,0.9896,1.0
+frequency_pct (KS),,,0.4336,,0.2331,
+note,"Synthetic categories can only take values present in the 5 real records; tests therefore cannot fail by construction, and n = 5 gives almost no power.",,,,,

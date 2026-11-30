@@ -1,0 +1,46 @@
+{
+ "raw_rows": 935,
+ "clean_rows_all": 713,
+ "clean_rows_traced_only": 670,
+ "pending_rows (Saudi Arabia, Canada)": 43,
+ "sources_traced": 7,
+ "countries_traced": [
+  "Bangladesh",
+  "Brazil",
+  "Denmark",
+  "Ethiopia",
+  "Iran",
+  "Japan",
+  "Multinational (6 Arab countries)"
+ ],
+ "platforms_traced": {
+  "mRNA": 286,
+  "Viral Vector": 231,
+  "Inactivated": 139,
+  "Mixed": 14
+ },
+ "classes_traced": {
+  "Systemic": 377,
+  "Skin": 79,
+  "Local_Injection_Site": 54,
+  "Musculoskeletal": 44,
+  "Gastrointestinal": 41,
+  "CardioRespiratory": 40,
+  "Neurological": 32,
+  "Rare_Systems": 3
+ },
+ "severity_traced": {
+  "Mild": 489,
+  "Moderate": 142,
+  "Severe": 39
+ },
+ "region_traced": {
+  "Asia": 432,
+  "Middle East & North Africa": 98,
+  "Middle East": 88,
+  "Africa": 28,
+  "South America": 14,
+  "Europe": 10
+ },
+ "bangladesh_japan_share_traced": 64.5
+}

@@ -1,0 +1,37 @@
+model,variant,metric,mean_change,sd_change,p_wilcoxon
+Random Forest,+ bootstrap balancing (training only),acc,-0.0172,0.0205,0.0273
+Random Forest,+ bootstrap balancing (training only),f1_macro,-0.0046,0.037,1.0
+Random Forest,without dose,acc,0.0075,0.0086,0.0234
+Random Forest,without dose,f1_macro,0.0113,0.02,0.1309
+Random Forest,without frequency_pct and freq_bin,acc,-0.2776,0.049,0.002
+Random Forest,without frequency_pct and freq_bin,f1_macro,-0.19,0.0435,0.002
+Random Forest,without platform,acc,-0.0284,0.0216,0.0039
+Random Forest,without platform,f1_macro,-0.023,0.0348,0.084
+Random Forest,without region,acc,-0.0709,0.0266,0.002
+Random Forest,without region,f1_macro,-0.0558,0.0251,0.002
+Random Forest,without severity,acc,-0.0299,0.0246,0.0039
+Random Forest,without severity,f1_macro,-0.0588,0.0525,0.0039
+SVM (RBF),+ bootstrap balancing (training only),acc,0.0231,0.0304,0.0391
+SVM (RBF),+ bootstrap balancing (training only),f1_macro,0.0151,0.0339,0.2324
+SVM (RBF),without dose,acc,-0.0007,0.0124,0.7383
+SVM (RBF),without dose,f1_macro,0.0017,0.0187,0.7695
+SVM (RBF),without frequency_pct and freq_bin,acc,-0.2545,0.0434,0.002
+SVM (RBF),without frequency_pct and freq_bin,f1_macro,-0.1747,0.0588,0.002
+SVM (RBF),without platform,acc,-0.0478,0.0364,0.0039
+SVM (RBF),without platform,f1_macro,-0.0342,0.0463,0.0645
+SVM (RBF),without region,acc,-0.0843,0.0193,0.002
+SVM (RBF),without region,f1_macro,-0.0766,0.037,0.002
+SVM (RBF),without severity,acc,-0.0455,0.0252,0.0039
+SVM (RBF),without severity,f1_macro,-0.0717,0.0501,0.0039
+XGBoost,+ bootstrap balancing (training only),acc,-0.0321,0.027,0.0156
+XGBoost,+ bootstrap balancing (training only),f1_macro,0.0075,0.0348,0.4922
+XGBoost,without dose,acc,0.0097,0.0183,0.0938
+XGBoost,without dose,f1_macro,0.0122,0.0317,0.2754
+XGBoost,without frequency_pct and freq_bin,acc,-0.0448,0.033,0.0039
+XGBoost,without frequency_pct and freq_bin,f1_macro,-0.1356,0.0437,0.002
+XGBoost,without platform,acc,-0.0224,0.0339,0.1035
+XGBoost,without platform,f1_macro,-0.0384,0.0463,0.0273
+XGBoost,without region,acc,-0.0507,0.0253,0.002
+XGBoost,without region,f1_macro,-0.0645,0.0474,0.0039
+XGBoost,without severity,acc,-0.041,0.0363,0.002
+XGBoost,without severity,f1_macro,-0.0942,0.0502,0.002

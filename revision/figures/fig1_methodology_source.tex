@@ -1,0 +1,40 @@
+\documentclass[border=2pt]{standalone}
+\usepackage{mathptmx}
+\usepackage[T1]{fontenc}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc,decorations.pathreplacing}
+\begin{document}
+\frenchspacing\footnotesize\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}[
+  node distance=4.2mm and 7mm,
+  step/.style={draw=black, line width=0.5pt, rounded corners=1pt, align=center, text width=60mm,
+               minimum height=9.5mm, inner sep=2.2pt, fill=#1},
+  step/.default=white,
+  side/.style={draw=black!70, line width=0.4pt, align=left, text width=74mm, font=\footnotesize, minimum height=9.5mm,
+               inner sep=2.6pt, fill=black!4},
+  arr/.style={-{Stealth[length=1.8mm,width=1.4mm]}, line width=0.5pt},
+  sarr/.style={-{Stealth[length=1.5mm,width=1.2mm]}, line width=0.4pt, draw=black!70},
+  brace/.style={decorate, decoration={brace, amplitude=4pt, mirror}, line width=0.5pt},
+  glab/.style={rotate=90, anchor=south, font=\footnotesize\bfseries}]
+\colorlet{dc}{blue!5}
+\colorlet{vc}{black!0}
+\node[step=dc] (s1) {\textbf{Source search and extraction}\\7 peer-reviewed studies, 754 rows};
+\node[step=dc, below=of s1] (s2) {\textbf{Provenance check}\\each value matched to its source table};
+\node[step=dc, below=of s2] (s3) {\textbf{Harmonization}\\platform (4), organ system (8, MedDRA SOC),\\severity (3, CTCAE), region (6)};
+\node[step=dc, below=of s3] (s4) {\textbf{Harmonized dataset}\\670 records from 7 peer-reviewed studies};
+\node[step=vc, below=7mm of s4] (s5) {\textbf{Classification data}\\667 records, 7 classes, 14 features};
+\node[step=vc, below=of s5] (s6) {\textbf{Stratified 80/20 split, seeds 0--9}\\533 training / 134 test records per split};
+\node[step=vc, below=of s6] (s7) {\textbf{Model selection on the training part}\\3-fold grid search (macro-F1),\\7 models + 2 baselines};
+\node[step=vc, below=of s7] (s8) {\textbf{Evaluation on the test part}\\mean $\pm$ SD over splits;\\Wilcoxon and McNemar tests};
+\foreach \a/\b in {s1/s2,s2/s3,s3/s4,s4/s5,s5/s6,s6/s7,s7/s8} \draw[arr] (\a) -- (\b);
+
+\node[side, right=of s2] (r2) {Brazilian combined-vaccine block merged: 45 $\rightarrow$ 15 rows; two values corrected to the source.};
+\node[side, right=of s3] (r3) {Removed 48 rows not describing a specific AE and 6 rows with missing values (Denmark 5, Arab cohort 1).};
+\node[side, right=of s5] (r5) {Rare\_Systems ($n = 3$) described only; no synthetic records.};
+\node[side, right=of s8] (r8) {Additional analyses: per-class results, feature ablation, training-only balancing, leave-one-source-out.};
+\foreach \a/\b in {s2/r2,s3/r3,s5/r5,s8/r8} \draw[sarr] (\a.east) -- (\b.west);
+
+\draw[brace] ([xshift=-3mm]s1.north west) -- ([xshift=-3mm]s4.south west) node[midway, xshift=-3.5mm, glab] {Dataset construction};
+\draw[brace] ([xshift=-3mm]s5.north west) -- ([xshift=-3mm]s8.south west) node[midway, xshift=-3.5mm, glab] {Validation};
+\end{tikzpicture}
+\end{document}

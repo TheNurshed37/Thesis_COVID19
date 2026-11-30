@@ -1,0 +1,7 @@
+step,reason,rows,countries
+provenance removal,REMOVE_NONACADEMIC,7,Spain
+provenance removal,REMOVE_NOT_AE,36,China
+provenance removal,REMOVE_UNTRACEABLE,72,"Poland, USA"
+Brazil collapse,combined-vaccine values copied to 3 vaccines,30,Brazil
+non-AE rows,aggregate / none / other categories,56,"Bangladesh, Brazil, Ethiopia, Iran, Multinational (6 Arab countries), Saudi Arabia"
+incomplete records,missing required value,21,"Indonesia 15, Denmark 5, Multinational (6 Arab countries) 1"

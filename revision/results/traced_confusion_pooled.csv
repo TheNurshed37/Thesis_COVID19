@@ -1,0 +1,8 @@
+,CardioRespiratory,Gastrointestinal,Local_Injection_Site,Musculoskeletal,Neurological,Skin,Systemic
+CardioRespiratory,25,27,4,5,18,1,0
+Gastrointestinal,29,20,5,4,7,15,0
+Local_Injection_Site,3,0,75,0,11,6,15
+Musculoskeletal,0,11,0,67,11,1,0
+Neurological,9,8,0,20,18,5,0
+Skin,3,15,1,28,4,109,0
+Systemic,0,13,177,54,10,8,498
